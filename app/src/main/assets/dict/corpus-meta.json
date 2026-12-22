@@ -1,0 +1,10 @@
+{
+  "upstreamRepo": "antigravity-cn-community/Antigravity-Chinese-Localization",
+  "upstreamCommit": "ba43abe3275b036cd9de41e9e698771e0e1da38a",
+  "upstreamVersion": "2.42.0",
+  "syncedAt": "2026-12-22T13:24:25.655Z",
+  "windowsEntries": 6887,
+  "mobileEntries": 832,
+  "coreWords": 698,
+  "dynamicRules": 781
+}

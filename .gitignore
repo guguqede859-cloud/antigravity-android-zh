@@ -1,0 +1,19 @@
+# Build outputs and caches
+build/
+dist/
+.gradle/
+app/build/
+local.properties
+*.iml
+.idea/
+
+# Private release signing keystores (NEVER commit!)
+keystore/
+*.jks
+*.keystore
+*.p12
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+*~

@@ -1,0 +1,7844 @@
+{
+  "version": "1.0.0",
+  "rules": [
+    {
+      "id": "r_0001",
+      "keys": [
+        "connected"
+      ],
+      "pattern": "^Connected\\s*·\\s*Direct(?:\\s+on\\s+your\\s+local\\s+network)?$",
+      "flags": "i",
+      "replacement": "已连接 · 局域网直连",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0002",
+      "keys": [
+        "connected"
+      ],
+      "pattern": "^Connected\\s*·\\s*Relayed(?:\\s+remotely)?$",
+      "flags": "i",
+      "replacement": "已连接 · 远程中继",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0003",
+      "keys": [
+        "connected"
+      ],
+      "pattern": "^Connected\\s+to\\s+WSL:\\s*(.+)$",
+      "flags": "i",
+      "replacement": "已连接到 WSL：$1",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0004",
+      "keys": [
+        "connected"
+      ],
+      "pattern": "^Connected\\s+to\\s+(.+)$",
+      "flags": "i",
+      "replacement": "已连接到 $1",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0005",
+      "keys": [
+        "connecting"
+      ],
+      "pattern": "^Connecting\\s+to\\s+(.+?)(?:\\.{3}|…)?$",
+      "flags": "i",
+      "replacement": "正在连接到 $1…",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0006",
+      "keys": [
+        "reconnecting"
+      ],
+      "pattern": "^Reconnecting\\s+to\\s+(.+?)(?:\\.{3}|…)?$",
+      "flags": "i",
+      "replacement": "正在重新连接到 $1…",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0007",
+      "keys": [
+        "disconnected"
+      ],
+      "pattern": "^Disconnected\\s+from\\s+(.+)$",
+      "flags": "i",
+      "replacement": "已断开与 $1 的连接",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0008",
+      "keys": [
+        "offline"
+      ],
+      "pattern": "^Offline\\s*·\\s*Last\\s+seen\\s+(.+)$",
+      "flags": "i",
+      "replacement": "离线 · 上次在线 $1",
+      "translateGroups": [
+        1
+      ]
+    },
+    {
+      "id": "r_0009",
+      "keys": [
+        "available"
+      ],
+      "pattern": "^Available\\s+on\\s+(.+)$",
+      "flags": "i",
+      "replacement": "在 $1 上可用",
+      "translateGroups": [
+        1
+      ]
+    },
+    {
+      "id": "r_0010",
+      "keys": [
+        "paired"
+      ],
+      "pattern": "^Paired\\s+with\\s+(.+)$",
+      "flags": "i",
+      "replacement": "已与 $1 配对",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0011",
+      "keys": [
+        "unpair"
+      ],
+      "pattern": "^Unpair\\s+([^?\\r\\n]{1,80})\\??$",
+      "flags": "i",
+      "replacement": "取消配对 $1？",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0012",
+      "keys": [
+        "remove"
+      ],
+      "pattern": "^Remove\\s+([^?\\r\\n]{1,80})\\s+from\\s+connected\\s+(?:machines|devices|computers)\\??$",
+      "flags": "i",
+      "replacement": "从已连接设备中移除 $1？",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0013",
+      "keys": [
+        "__digit__"
+      ],
+      "pattern": "^(\\d+)\\s+(?:connected\\s+)?devices?\\s+connected$",
+      "flags": "i",
+      "replacement": "已连接 $1 台设备",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0014",
+      "keys": [
+        "__digit__"
+      ],
+      "pattern": "^(\\d+)\\s+(?:connected\\s+)?(?:machines?|computers?)\\s+(?:connected|online)$",
+      "flags": "i",
+      "replacement": "$1 台电脑在线",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0015",
+      "keys": [
+        "__digit__"
+      ],
+      "pattern": "^(\\d+)\\s+(?:machines?|computers?)\\s+available$",
+      "flags": "i",
+      "replacement": "$1 台电脑可用",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0016",
+      "keys": [
+        "__digit__"
+      ],
+      "pattern": "^(\\d+)\\s+devices?$",
+      "flags": "i",
+      "replacement": "$1 台设备",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0017",
+      "keys": [
+        "__digit__"
+      ],
+      "pattern": "^(\\d+)\\s+(?:machines?|computers?)$",
+      "flags": "i",
+      "replacement": "$1 台电脑",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0018",
+      "keys": [
+        "__digit__"
+      ],
+      "pattern": "^(\\d+)\\s+runs?\\s+needs?\\s+you$",
+      "flags": "i",
+      "replacement": "$1 个任务需要处理",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0019",
+      "keys": [
+        "__digit__"
+      ],
+      "pattern": "^(\\d+)\\s+needs?\\s+you$",
+      "flags": "i",
+      "replacement": "$1 项需要处理",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0020",
+      "keys": [
+        "__digit__"
+      ],
+      "pattern": "^(\\d+)\\s+active\\s+runs?$",
+      "flags": "i",
+      "replacement": "$1 个运行中任务",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0021",
+      "keys": [
+        "__digit__"
+      ],
+      "pattern": "^(\\d+)\\s+finished\\s+runs?$",
+      "flags": "i",
+      "replacement": "$1 个已完成任务",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0022",
+      "keys": [
+        "__digit__"
+      ],
+      "pattern": "^(\\d+)\\s+failed\\s+runs?$",
+      "flags": "i",
+      "replacement": "$1 个失败任务",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0023",
+      "keys": [
+        "__digit__"
+      ],
+      "pattern": "^(\\d+)\\s+paused\\s+runs?$",
+      "flags": "i",
+      "replacement": "$1 个已暂停任务",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0024",
+      "keys": [
+        "__digit__"
+      ],
+      "pattern": "^(\\d+)\\s+pending\\s+approvals?$",
+      "flags": "i",
+      "replacement": "$1 项待批准",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0025",
+      "keys": [
+        "__digit__"
+      ],
+      "pattern": "^(\\d+)\\s+runs?$",
+      "flags": "i",
+      "replacement": "$1 个任务",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0026",
+      "keys": [
+        "__digit__"
+      ],
+      "pattern": "^(\\d+)\\s+tasks?$",
+      "flags": "i",
+      "replacement": "$1 个任务",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0027",
+      "keys": [
+        "__digit__"
+      ],
+      "pattern": "^(\\d+)\\s+background\\s+tasks?$",
+      "flags": "i",
+      "replacement": "$1 个后台任务",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0028",
+      "keys": [
+        "__digit__"
+      ],
+      "pattern": "^(\\d+)\\s+agents?$",
+      "flags": "i",
+      "replacement": "$1 个智能体",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0029",
+      "keys": [
+        "__digit__"
+      ],
+      "pattern": "^(\\d+)\\s+subagents?$",
+      "flags": "i",
+      "replacement": "$1 个子智能体",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0030",
+      "keys": [
+        "__digit__"
+      ],
+      "pattern": "^(\\d+)\\s+steps?$",
+      "flags": "i",
+      "replacement": "$1 个步骤",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0031",
+      "keys": [
+        "step"
+      ],
+      "pattern": "^Step\\s+(\\d+)\\s+of\\s+(\\d+)$",
+      "flags": "i",
+      "replacement": "第 $1 / $2 步",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0032",
+      "keys": [
+        "step"
+      ],
+      "pattern": "^Step\\s+(\\d+)\\s*:\\s*(.+)$",
+      "flags": "i",
+      "replacement": "步骤 $1：$2",
+      "translateGroups": [
+        2
+      ]
+    },
+    {
+      "id": "r_0033",
+      "keys": [
+        "turn"
+      ],
+      "pattern": "^Turn\\s+(\\d+)$",
+      "flags": "i",
+      "replacement": "第 $1 轮",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0034",
+      "keys": [
+        "__digit__"
+      ],
+      "pattern": "^(\\d+)\\s+turns?$",
+      "flags": "i",
+      "replacement": "$1 轮对话",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0035",
+      "keys": [
+        "running"
+      ],
+      "pattern": "^Running\\s+on\\s+([^\\r\\n]{1,80})$",
+      "flags": "i",
+      "replacement": "正在 $1 上运行",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0036",
+      "keys": [
+        "running"
+      ],
+      "pattern": "^Running\\s+for\\s+(\\d+)\\s*s(?:ec(?:ond)?s?)?$",
+      "flags": "i",
+      "replacement": "已运行 $1 秒",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0037",
+      "keys": [
+        "running"
+      ],
+      "pattern": "^Running\\s+for\\s+(\\d+)\\s*m(?:in(?:ute)?s?)?$",
+      "flags": "i",
+      "replacement": "已运行 $1 分钟",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0038",
+      "keys": [
+        "running"
+      ],
+      "pattern": "^Running\\s+for\\s+(\\d+)\\s*h(?:our)?s?$",
+      "flags": "i",
+      "replacement": "已运行 $1 小时",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0039",
+      "keys": [
+        "finished",
+        "completed"
+      ],
+      "pattern": "^(?:Finished|Completed)\\s+in\\s+(\\d+)\\s*s(?:ec(?:ond)?s?)?$",
+      "flags": "i",
+      "replacement": "已完成（用时 $1 秒）",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0040",
+      "keys": [
+        "finished",
+        "completed"
+      ],
+      "pattern": "^(?:Finished|Completed)\\s+in\\s+(\\d+)\\s*m(?:in(?:ute)?s?)?$",
+      "flags": "i",
+      "replacement": "已完成（用时 $1 分钟）",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0041",
+      "keys": [
+        "finished",
+        "completed"
+      ],
+      "pattern": "^(?:Finished|Completed)\\s+in\\s+(\\d+)\\s*h(?:our)?s?$",
+      "flags": "i",
+      "replacement": "已完成（用时 $1 小时）",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0042",
+      "keys": [
+        "queued"
+      ],
+      "pattern": "^Queued\\s+on\\s+([^\\r\\n]{1,80})$",
+      "flags": "i",
+      "replacement": "正在 $1 上排队",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0043",
+      "keys": [
+        "started"
+      ],
+      "pattern": "^Started\\s+by\\s+([^\\r\\n]{1,80})$",
+      "flags": "i",
+      "replacement": "由 $1 启动",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0044",
+      "keys": [
+        "__digit__"
+      ],
+      "pattern": "^(\\d+)\\s*s(?:ec(?:ond)?s?)?\\s+ago$",
+      "flags": "i",
+      "replacement": "$1 秒前",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0045",
+      "keys": [
+        "__digit__"
+      ],
+      "pattern": "^(\\d+)\\s*m(?:in(?:ute)?s?)?\\s+ago$",
+      "flags": "i",
+      "replacement": "$1 分钟前",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0046",
+      "keys": [
+        "__digit__"
+      ],
+      "pattern": "^(\\d+)\\s*h(?:r|our)?s?\\s+ago$",
+      "flags": "i",
+      "replacement": "$1 小时前",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0047",
+      "keys": [
+        "__digit__"
+      ],
+      "pattern": "^(\\d+)\\s*d(?:ay)?s?\\s+ago$",
+      "flags": "i",
+      "replacement": "$1 天前",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0048",
+      "keys": [
+        "__digit__"
+      ],
+      "pattern": "^(\\d+)\\s*w(?:eek)?s?\\s+ago$",
+      "flags": "i",
+      "replacement": "$1 周前",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0049",
+      "keys": [
+        "__digit__"
+      ],
+      "pattern": "^(\\d+)\\s*mo(?:nth)?s?\\s+ago$",
+      "flags": "i",
+      "replacement": "$1 个月前",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0050",
+      "keys": [
+        "__digit__"
+      ],
+      "pattern": "^(\\d+)\\s*y(?:ear)?s?\\s+ago$",
+      "flags": "i",
+      "replacement": "$1 年前",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0051",
+      "keys": [
+        "in"
+      ],
+      "pattern": "^in\\s+(\\d+)\\s*s(?:ec(?:ond)?s?)?$",
+      "flags": "i",
+      "replacement": "$1 秒后",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0052",
+      "keys": [
+        "in"
+      ],
+      "pattern": "^in\\s+(\\d+)\\s*m(?:in(?:ute)?s?)?$",
+      "flags": "i",
+      "replacement": "$1 分钟后",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0053",
+      "keys": [
+        "in"
+      ],
+      "pattern": "^in\\s+(\\d+)\\s*h(?:r|our)?s?$",
+      "flags": "i",
+      "replacement": "$1 小时后",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0054",
+      "keys": [
+        "in"
+      ],
+      "pattern": "^in\\s+(\\d+)\\s*d(?:ay)?s?$",
+      "flags": "i",
+      "replacement": "$1 天后",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0055",
+      "keys": [
+        "last"
+      ],
+      "pattern": "^Last\\s+seen\\s+(.+)$",
+      "flags": "i",
+      "replacement": "上次在线：$1",
+      "translateGroups": [
+        1
+      ]
+    },
+    {
+      "id": "r_0056",
+      "keys": [
+        "last"
+      ],
+      "pattern": "^Last\\s+active\\s+(.+)$",
+      "flags": "i",
+      "replacement": "上次活跃：$1",
+      "translateGroups": [
+        1
+      ]
+    },
+    {
+      "id": "r_0057",
+      "keys": [
+        "last"
+      ],
+      "pattern": "^Last\\s+run\\s*:?\\s*(.+)$",
+      "flags": "i",
+      "replacement": "上次运行：$1",
+      "translateGroups": [
+        1
+      ]
+    },
+    {
+      "id": "r_0058",
+      "keys": [
+        "next"
+      ],
+      "pattern": "^Next\\s+run\\s*:?\\s*(.+)$",
+      "flags": "i",
+      "replacement": "下次运行：$1",
+      "translateGroups": [
+        1
+      ]
+    },
+    {
+      "id": "r_0059",
+      "keys": [
+        "updated"
+      ],
+      "pattern": "^Updated\\s+(.+)$",
+      "flags": "i",
+      "replacement": "更新于 $1",
+      "translateGroups": [
+        1
+      ]
+    },
+    {
+      "id": "r_0060",
+      "keys": [
+        "created"
+      ],
+      "pattern": "^Created\\s+(.+)$",
+      "flags": "i",
+      "replacement": "创建于 $1",
+      "translateGroups": [
+        1
+      ]
+    },
+    {
+      "id": "r_0061",
+      "keys": [
+        "expires"
+      ],
+      "pattern": "^Expires\\s+in\\s+(\\d+)\\s*m(?:in(?:ute)?s?)?$",
+      "flags": "i",
+      "replacement": "$1 分钟后过期",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0062",
+      "keys": [
+        "expires"
+      ],
+      "pattern": "^Expires\\s+in\\s+(\\d+)\\s*h(?:our)?s?$",
+      "flags": "i",
+      "replacement": "$1 小时后过期",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0063",
+      "keys": [
+        "expires"
+      ],
+      "pattern": "^Expires\\s+in\\s+(\\d+)\\s*d(?:ay)?s?$",
+      "flags": "i",
+      "replacement": "$1 天后过期",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0064",
+      "keys": [
+        "resets",
+        "reset"
+      ],
+      "pattern": "^Resets?\\s+in\\s+(\\d+)\\s*m(?:in(?:ute)?s?)?$",
+      "flags": "i",
+      "replacement": "$1 分钟后重置",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0065",
+      "keys": [
+        "resets",
+        "reset"
+      ],
+      "pattern": "^Resets?\\s+in\\s+(\\d+)\\s*h(?:our)?s?$",
+      "flags": "i",
+      "replacement": "$1 小时后重置",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0066",
+      "keys": [
+        "resets",
+        "reset"
+      ],
+      "pattern": "^Resets?\\s+in\\s+(\\d+)\\s*d(?:ay)?s?$",
+      "flags": "i",
+      "replacement": "$1 天后重置",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0067",
+      "keys": [
+        "every"
+      ],
+      "pattern": "^Every\\s+(\\d+)\\s+minutes?$",
+      "flags": "i",
+      "replacement": "每 $1 分钟",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0068",
+      "keys": [
+        "every"
+      ],
+      "pattern": "^Every\\s+(\\d+)\\s+hours?$",
+      "flags": "i",
+      "replacement": "每 $1 小时",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0069",
+      "keys": [
+        "daily"
+      ],
+      "pattern": "^Daily\\s+at\\s+(.+)$",
+      "flags": "i",
+      "replacement": "每天 $1",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0070",
+      "keys": [
+        "allow"
+      ],
+      "pattern": "^Allow\\s+this\\s+plugin\\s+to\\s+([^?\\r\\n]{1,160})\\?$",
+      "flags": "i",
+      "replacement": "允许此插件执行“$1”吗？",
+      "translateGroups": [
+        1
+      ]
+    },
+    {
+      "id": "r_0071",
+      "keys": [
+        "allow"
+      ],
+      "pattern": "^Allow\\s+the\\s+([^?\\r\\n]{1,80}?)\\s+plugin\\s+to\\s+([^?\\r\\n]{1,160})\\?$",
+      "flags": "i",
+      "replacement": "允许 $1 插件执行“$2”吗？",
+      "translateGroups": [
+        2
+      ]
+    },
+    {
+      "id": "r_0072",
+      "keys": [
+        "allow"
+      ],
+      "pattern": "^Allow\\s+access\\s+to\\s+([^?\\r\\n]{1,120})\\?$",
+      "flags": "i",
+      "replacement": "允许访问 $1 吗？",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0073",
+      "keys": [
+        "allow"
+      ],
+      "pattern": "^Allow\\s+([^?\\r\\n]{1,60}?)\\s+to\\s+([^?\\r\\n]{1,140})\\?$",
+      "flags": "i",
+      "replacement": "允许 $1 $2 吗？",
+      "translateGroups": [
+        2
+      ]
+    },
+    {
+      "id": "r_0074",
+      "keys": [
+        "always"
+      ],
+      "pattern": "^Always\\s+allow\\s+([^?\\r\\n]{1,120})\\??$",
+      "flags": "i",
+      "replacement": "始终允许 $1",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0075",
+      "keys": [
+        "approve"
+      ],
+      "pattern": "^Approve\\s+([^?\\r\\n]{1,120})\\?$",
+      "flags": "i",
+      "replacement": "批准 $1 吗？",
+      "translateGroups": [
+        1
+      ]
+    },
+    {
+      "id": "r_0076",
+      "keys": [
+        "deny"
+      ],
+      "pattern": "^Deny\\s+access\\s+to\\s+([^?\\r\\n]{1,120})\\?$",
+      "flags": "i",
+      "replacement": "拒绝访问 $1 吗？",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0077",
+      "keys": [
+        "deny"
+      ],
+      "pattern": "^Deny\\s+([^?\\r\\n]{1,120})\\?$",
+      "flags": "i",
+      "replacement": "拒绝 $1 吗？",
+      "translateGroups": [
+        1
+      ]
+    },
+    {
+      "id": "r_0078",
+      "keys": [
+        "reject"
+      ],
+      "pattern": "^Reject\\s+([^?\\r\\n]{1,120})\\?$",
+      "flags": "i",
+      "replacement": "拒绝 $1 吗？",
+      "translateGroups": [
+        1
+      ]
+    },
+    {
+      "id": "r_0079",
+      "keys": [
+        "needs"
+      ],
+      "pattern": "^Needs\\s+your\\s+approval\\s*:\\s*(.+)$",
+      "flags": "i",
+      "replacement": "需要您的批准：$1",
+      "translateGroups": [
+        1
+      ]
+    },
+    {
+      "id": "r_0080",
+      "keys": [
+        "waiting"
+      ],
+      "pattern": "^Waiting\\s+for\\s+your\\s+approval\\s+to\\s+(.+)$",
+      "flags": "i",
+      "replacement": "等待您批准：$1",
+      "translateGroups": [
+        1
+      ]
+    },
+    {
+      "id": "r_0081",
+      "keys": [
+        "waiting"
+      ],
+      "pattern": "^Waiting\\s+for\\s+approval\\s+on\\s+(.+)$",
+      "flags": "i",
+      "replacement": "正在 $1 上等待批准",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0082",
+      "keys": [
+        "command"
+      ],
+      "pattern": "^Command\\s+requires\\s+approval\\s*:\\s*(.+)$",
+      "flags": "i",
+      "replacement": "命令需要批准：$1",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0083",
+      "keys": null,
+      "pattern": "^([^\\r\\n]{1,60})\\s+wants\\s+to\\s+run\\s+a\\s+command\\.?$",
+      "flags": "i",
+      "replacement": "$1 请求运行命令",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0084",
+      "keys": null,
+      "pattern": "^([^\\r\\n]{1,60})\\s+wants\\s+to\\s+edit\\s+([^\\r\\n]{1,120})$",
+      "flags": "i",
+      "replacement": "$1 请求编辑 $2",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0085",
+      "keys": null,
+      "pattern": "^([^\\r\\n]{1,60})\\s+wants\\s+to\\s+access\\s+([^\\r\\n]{1,120})$",
+      "flags": "i",
+      "replacement": "$1 请求访问 $2",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0086",
+      "keys": null,
+      "pattern": "^([^\\r\\n]{1,60})\\s+needs\\s+your\\s+approval\\.?$",
+      "flags": "i",
+      "replacement": "$1 需要您的批准",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0087",
+      "keys": null,
+      "pattern": "^([^\\r\\n]{1,60})\\s+needs\\s+your\\s+input\\.?$",
+      "flags": "i",
+      "replacement": "$1 需要您的输入",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0088",
+      "keys": null,
+      "pattern": "^([^\\r\\n]{1,60})\\s+needs\\s+your\\s+attention\\.?$",
+      "flags": "i",
+      "replacement": "$1 需要您的关注",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0089",
+      "keys": [
+        "__digit__"
+      ],
+      "pattern": "^(\\d+)\\s+files?\\s+changed$",
+      "flags": "i",
+      "replacement": "已更改 $1 个文件",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0090",
+      "keys": [
+        "__digit__"
+      ],
+      "pattern": "^(\\d+)\\s+changed\\s+files?$",
+      "flags": "i",
+      "replacement": "$1 个更改的文件",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0091",
+      "keys": [
+        "__digit__"
+      ],
+      "pattern": "^(\\d+)\\s+additions?,\\s*(\\d+)\\s+deletions?$",
+      "flags": "i",
+      "replacement": "新增 $1 行，删除 $2 行",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0092",
+      "keys": [
+        "__digit__"
+      ],
+      "pattern": "^(\\d+)\\s+changes?\\s+to\\s+review$",
+      "flags": "i",
+      "replacement": "$1 处更改待审查",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0093",
+      "keys": [
+        "review"
+      ],
+      "pattern": "^Review\\s+(\\d+)\\s+changes?$",
+      "flags": "i",
+      "replacement": "审查 $1 处更改",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0094",
+      "keys": [
+        "__digit__"
+      ],
+      "pattern": "^(\\d+)\\s+unresolved\\s+comments?$",
+      "flags": "i",
+      "replacement": "$1 条未解决评论",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0095",
+      "keys": [
+        "__digit__"
+      ],
+      "pattern": "^(\\d+)\\s+comments?$",
+      "flags": "i",
+      "replacement": "$1 条评论",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0096",
+      "keys": [
+        "__digit__"
+      ],
+      "pattern": "^(\\d+)\\s+commits?\\s+ahead$",
+      "flags": "i",
+      "replacement": "领先 $1 个提交",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0097",
+      "keys": [
+        "__digit__"
+      ],
+      "pattern": "^(\\d+)\\s+commits?\\s+behind$",
+      "flags": "i",
+      "replacement": "落后 $1 个提交",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0098",
+      "keys": [
+        "__digit__"
+      ],
+      "pattern": "^(\\d+)\\s+commits?$",
+      "flags": "i",
+      "replacement": "$1 个提交",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0099",
+      "keys": [
+        "__digit__"
+      ],
+      "pattern": "^(\\d+)\\s+conflicts?$",
+      "flags": "i",
+      "replacement": "$1 处冲突",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0100",
+      "keys": [
+        "branch"
+      ],
+      "pattern": "^Branch\\s*:\\s*(.+)$",
+      "flags": "i",
+      "replacement": "分支：$1",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0101",
+      "keys": [
+        "repository",
+        "repo"
+      ],
+      "pattern": "^Repo(?:sitory)?\\s*:\\s*(.+)$",
+      "flags": "i",
+      "replacement": "仓库：$1",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0102",
+      "keys": [
+        "modified"
+      ],
+      "pattern": "^Modified\\s+in\\s+([^\\r\\n]{1,120})$",
+      "flags": "i",
+      "replacement": "已在 $1 中修改",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0103",
+      "keys": [
+        "viewing"
+      ],
+      "pattern": "^Viewing\\s+([^\\r\\n]{1,120})$",
+      "flags": "i",
+      "replacement": "正在查看 $1",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0104",
+      "keys": null,
+      "pattern": "^([^\\r\\n·]{2,80}?)\\s*·\\s*Low$",
+      "flags": "",
+      "replacement": "$1 · 低",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0105",
+      "keys": null,
+      "pattern": "^([^\\r\\n·]{2,80}?)\\s*·\\s*Medium$",
+      "flags": "",
+      "replacement": "$1 · 中",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0106",
+      "keys": null,
+      "pattern": "^([^\\r\\n·]{2,80}?)\\s*·\\s*High$",
+      "flags": "",
+      "replacement": "$1 · 高",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0107",
+      "keys": null,
+      "pattern": "^([^\\r\\n·]{2,80}?)\\s*·\\s*Extra(?:\\s+High)?$",
+      "flags": "i",
+      "replacement": "$1 · 超高",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0108",
+      "keys": null,
+      "pattern": "^([^\\r\\n·]{2,80}?)\\s*·\\s*Max$",
+      "flags": "",
+      "replacement": "$1 · 极限",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0109",
+      "keys": [
+        "model"
+      ],
+      "pattern": "^Model\\s*:\\s*(.+)$",
+      "flags": "i",
+      "replacement": "模型：$1",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0110",
+      "keys": [
+        "effort"
+      ],
+      "pattern": "^Effort\\s*:\\s*(.+)$",
+      "flags": "i",
+      "replacement": "思考强度：$1",
+      "translateGroups": [
+        1
+      ]
+    },
+    {
+      "id": "r_0111",
+      "keys": [
+        "using"
+      ],
+      "pattern": "^Using\\s+([A-Za-z0-9._ -]{2,60})$",
+      "flags": "i",
+      "replacement": "正在使用 $1",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0112",
+      "keys": [
+        "switched"
+      ],
+      "pattern": "^Switched\\s+to\\s+(.+)$",
+      "flags": "i",
+      "replacement": "已切换到 $1",
+      "translateGroups": [
+        1
+      ]
+    },
+    {
+      "id": "r_0113",
+      "keys": [
+        "__digit__"
+      ],
+      "pattern": "^(\\d+(?:\\.\\d+)?)%\\s+remaining$",
+      "flags": "i",
+      "replacement": "剩余 $1%",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0114",
+      "keys": [
+        "__digit__"
+      ],
+      "pattern": "^(\\d+(?:\\.\\d+)?)%\\s*left$",
+      "flags": "i",
+      "replacement": "可用 $1%",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0115",
+      "keys": [
+        "__digit__"
+      ],
+      "pattern": "^(\\d+(?:\\.\\d+)?)%\\s+used$",
+      "flags": "i",
+      "replacement": "已使用 $1%",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0116",
+      "keys": [
+        "__digit__"
+      ],
+      "pattern": "^([\\d,]+)\\s+AI\\s+credits?(?:\\s+remaining)?$",
+      "flags": "i",
+      "replacement": "剩余 $1 个 AI 点数",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0117",
+      "keys": [
+        "signed"
+      ],
+      "pattern": "^Signed\\s+in\\s+as\\s+(.+)$",
+      "flags": "i",
+      "replacement": "当前登录：$1",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0118",
+      "keys": [
+        "your"
+      ],
+      "pattern": "^Your\\s+Plan\\s*:\\s*(.+)$",
+      "flags": "i",
+      "replacement": "当前方案：$1",
+      "translateGroups": [
+        1
+      ]
+    },
+    {
+      "id": "r_0119",
+      "keys": [
+        "__digit__"
+      ],
+      "pattern": "^(\\d+)\\s+plugins?\\s+connected$",
+      "flags": "i",
+      "replacement": "已连接 $1 个插件",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0120",
+      "keys": [
+        "__digit__"
+      ],
+      "pattern": "^(\\d+)\\s+plugins?$",
+      "flags": "i",
+      "replacement": "$1 个插件",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0121",
+      "keys": [
+        "__digit__"
+      ],
+      "pattern": "^(\\d+)\\s+skills?\\s+enabled$",
+      "flags": "i",
+      "replacement": "已启用 $1 个技能",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0122",
+      "keys": [
+        "__digit__"
+      ],
+      "pattern": "^(\\d+)\\s+projects?$",
+      "flags": "i",
+      "replacement": "$1 个项目",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0123",
+      "keys": [
+        "project"
+      ],
+      "pattern": "^Project\\s*:\\s*(.+)$",
+      "flags": "i",
+      "replacement": "项目：$1",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0124",
+      "keys": [
+        "workspace"
+      ],
+      "pattern": "^Workspace\\s*:\\s*(.+)$",
+      "flags": "i",
+      "replacement": "工作区：$1",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0125",
+      "keys": [
+        "reconnect"
+      ],
+      "pattern": "^Reconnect\\s+([^\\r\\n]{1,80})$",
+      "flags": "i",
+      "replacement": "重新连接 $1",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0126",
+      "keys": null,
+      "pattern": "^([^\\r\\n]{1,60})\\s+needs\\s+reconnect$",
+      "flags": "i",
+      "replacement": "$1 需要重新连接",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0127",
+      "keys": [
+        "delete"
+      ],
+      "pattern": "^Delete\\s+(?:run|task|project|conversation)\\s+[“\"]([^”\"\\r\\n]{1,100})[”\"]\\??$",
+      "flags": "i",
+      "replacement": "删除“$1”？",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0128",
+      "keys": [
+        "archive"
+      ],
+      "pattern": "^Archive\\s+[“\"]([^”\"\\r\\n]{1,100})[”\"]\\??$",
+      "flags": "i",
+      "replacement": "归档“$1”？",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0129",
+      "keys": [
+        "search"
+      ],
+      "pattern": "^Search\\s+in\\s+([^\\r\\n]{1,80})(?:\\.{3}|…)?$",
+      "flags": "i",
+      "replacement": "在 $1 中搜索…",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0130",
+      "keys": [
+        "filter"
+      ],
+      "pattern": "^Filter\\s+by\\s+([^\\r\\n]{1,80})$",
+      "flags": "i",
+      "replacement": "按 $1 筛选",
+      "translateGroups": [
+        1
+      ]
+    },
+    {
+      "id": "r_0131",
+      "keys": [
+        "no"
+      ],
+      "pattern": "^No\\s+results\\s+for\\s+[“\"]?([^”\"\\r\\n]{1,100})[”\"]?\\.?$",
+      "flags": "i",
+      "replacement": "未找到与“$1”相关的结果",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0132",
+      "keys": [
+        "no"
+      ],
+      "pattern": "^No\\s+settings\\s+match\\s+[“\"]?([^”\"\\r\\n]{1,100})[”\"]?\\.?$",
+      "flags": "i",
+      "replacement": "未找到与“$1”匹配的设置",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0133",
+      "keys": [
+        "__digit__"
+      ],
+      "pattern": "^(\\d+)\\s+results?$",
+      "flags": "i",
+      "replacement": "$1 条结果",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0134",
+      "keys": [
+        "__digit__"
+      ],
+      "pattern": "^(\\d+)\\s+items?$",
+      "flags": "i",
+      "replacement": "$1 项",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0135",
+      "keys": [
+        "__digit__"
+      ],
+      "pattern": "^(\\d+)\\s+selected$",
+      "flags": "i",
+      "replacement": "已选择 $1 项",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0136",
+      "keys": [
+        "__other__"
+      ],
+      "pattern": "^\\+(\\d+)\\s+more$",
+      "flags": "i",
+      "replacement": "还有 $1 项",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0137",
+      "keys": [
+        "show"
+      ],
+      "pattern": "^Show\\s+(\\d+)\\s+more$",
+      "flags": "i",
+      "replacement": "再显示 $1 项",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0138",
+      "keys": [
+        "view",
+        "see"
+      ],
+      "pattern": "^(?:View|See)\\s+all\\s+(\\d+)\\s+(.+)$",
+      "flags": "i",
+      "replacement": "查看全部 $1 个$2",
+      "translateGroups": [
+        2
+      ]
+    },
+    {
+      "id": "r_0139",
+      "keys": [
+        "watching"
+      ],
+      "pattern": "^Watching\\s+([^\\r\\n]{1,80})\\s+live$",
+      "flags": "i",
+      "replacement": "正在观看 $1 的实时画面",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0140",
+      "keys": [
+        "controlling"
+      ],
+      "pattern": "^Controlling\\s+([^\\r\\n]{1,80})$",
+      "flags": "i",
+      "replacement": "正在控制 $1",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0141",
+      "keys": [
+        "live"
+      ],
+      "pattern": "^Live\\s+on\\s+([^\\r\\n]{1,80})$",
+      "flags": "i",
+      "replacement": "在 $1 上实时运行",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0142",
+      "keys": [
+        "hey"
+      ],
+      "pattern": "^Hey,\\s+([^!\\r\\n]{1,40})!?$",
+      "flags": "i",
+      "replacement": "嗨，$1！",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0143",
+      "keys": [
+        "welcome"
+      ],
+      "pattern": "^Welcome\\s+back,\\s+([^!\\r\\n]{1,40})!?$",
+      "flags": "i",
+      "replacement": "欢迎回来，$1！",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0144",
+      "keys": [
+        "good"
+      ],
+      "pattern": "^Good\\s+to\\s+see\\s+you,\\s+([^!\\r\\n]{1,40})!?$",
+      "flags": "i",
+      "replacement": "很高兴再次见到你，$1！",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0145",
+      "keys": [
+        "__digit__"
+      ],
+      "pattern": "^(\\d+)\\s+unread\\s+notifications?$",
+      "flags": "i",
+      "replacement": "$1 条未读通知",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0146",
+      "keys": [
+        "downloading"
+      ],
+      "pattern": "^Downloading\\s+([^\\r\\n]{1,120}?)(?:\\.{3}|…)?$",
+      "flags": "i",
+      "replacement": "正在下载 $1…",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0147",
+      "keys": [
+        "uploading"
+      ],
+      "pattern": "^Uploading\\s+([^\\r\\n]{1,120}?)(?:\\.{3}|…)?$",
+      "flags": "i",
+      "replacement": "正在上传 $1…",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0148",
+      "keys": [
+        "installing"
+      ],
+      "pattern": "^Installing\\s+([^\\r\\n]{1,120}?)(?:\\.{3}|…)?$",
+      "flags": "i",
+      "replacement": "正在安装 $1…",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0149",
+      "keys": [
+        "updating"
+      ],
+      "pattern": "^Updating\\s+([^\\r\\n]{1,120}?)(?:\\.{3}|…)?$",
+      "flags": "i",
+      "replacement": "正在更新 $1…",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0150",
+      "keys": [
+        "loading"
+      ],
+      "pattern": "^Loading\\s+([^\\r\\n]{1,120}?)(?:\\.{3}|…)?$",
+      "flags": "i",
+      "replacement": "正在加载 $1…",
+      "translateGroups": [
+        1
+      ]
+    },
+    {
+      "id": "r_0151",
+      "keys": [
+        "failed"
+      ],
+      "pattern": "^Failed\\s+to\\s+connect\\s+to\\s+([^\\r\\n]{1,120})$",
+      "flags": "i",
+      "replacement": "无法连接到 $1",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0152",
+      "keys": [
+        "failed"
+      ],
+      "pattern": "^Failed\\s+to\\s+load\\s+([^\\r\\n]{1,120})$",
+      "flags": "i",
+      "replacement": "加载 $1 失败",
+      "translateGroups": [
+        1
+      ]
+    },
+    {
+      "id": "r_0153",
+      "keys": [
+        "failed"
+      ],
+      "pattern": "^Failed\\s*:\\s*([^\\r\\n]{1,200})$",
+      "flags": "i",
+      "replacement": "失败：$1",
+      "translateGroups": [
+        1
+      ]
+    },
+    {
+      "id": "r_0154",
+      "keys": [
+        "error"
+      ],
+      "pattern": "^Error\\s*:\\s*([^\\r\\n]{1,200})$",
+      "flags": "i",
+      "replacement": "错误：$1",
+      "translateGroups": [
+        1
+      ]
+    },
+    {
+      "id": "r_0155",
+      "keys": [
+        "warning"
+      ],
+      "pattern": "^Warning\\s*:\\s*([^\\r\\n]{1,200})$",
+      "flags": "i",
+      "replacement": "警告：$1",
+      "translateGroups": [
+        1
+      ]
+    },
+    {
+      "id": "r_0156",
+      "keys": [
+        "version"
+      ],
+      "pattern": "^Version\\s+([0-9][A-Za-z0-9._+-]{0,40})$",
+      "flags": "i",
+      "replacement": "版本 $1",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0157",
+      "keys": [
+        "__other__"
+      ],
+      "pattern": "^([A-Za-z0-9._ -]*[A-Za-z0-9._-])\\s+that\\s+may\\s+offload\\s+routine\\s+steps\\s+to\\s+([A-Za-z0-9._ -]*[A-Za-z0-9._-])\\.\\s*Same\\s+([A-Za-z0-9._ -]*[A-Za-z0-9._-])-level\\s+quality,\\s*fewer\\s+tokens\\s+used\\.?$",
+      "flags": "i",
+      "replacement": "由 $1 主导，可将常规步骤分流至 $2 执行。保持 $3 级输出质量，消耗更少 Token。",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0158",
+      "keys": [
+        "effort"
+      ],
+      "pattern": "^Effort isn't adjustable for\\s+(.+?)\\.?$",
+      "flags": "i",
+      "replacement": "无法为 $1 调整思考档位。",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0159",
+      "keys": null,
+      "pattern": "^(.*?\\S)\\s+(?:is|are)\\s+not available (?:on|in) your (?:current )?plan\\.$",
+      "flags": "i",
+      "replacement": "$1 在你当前方案中不可用。",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0160",
+      "keys": [
+        "available"
+      ],
+      "pattern": "^Available AI Credits:\\s*(.+)$",
+      "flags": "i",
+      "replacement": "可用 AI 点数：$1",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0161",
+      "keys": null,
+      "pattern": "^(.*?\\S)\\s+Queues after the turn$",
+      "flags": "",
+      "replacement": "$1 在当前轮次结束后排队",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0162",
+      "keys": null,
+      "pattern": "^(.*?\\S)\\s+Sends immediately$",
+      "flags": "",
+      "replacement": "$1 立即发送",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0163",
+      "keys": null,
+      "pattern": "^(.*?\\S)\\s+On empty prompt, sends next in queue$",
+      "flags": "",
+      "replacement": "$1 输入框为空时，发送队列中的下一条",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0164",
+      "keys": [
+        "modified"
+      ],
+      "pattern": "^Modified\\s+in\\s+([a-zA-Z0-9_\\-/.]+)$",
+      "flags": "i",
+      "replacement": "已在 $1 中修改",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0165",
+      "keys": [
+        "permanently",
+        "__other__"
+      ],
+      "pattern": "^(?:Permanently delete|永久删除)[ \\t]+(\\S(?:[^\\r\\n]*?\\S)?)[ \\t]+(?:including|包括|包含)[ \\t]+(\\d+)[ \\t]+active[ \\t]+conversations?[ \\t]+and[ \\t]+(\\d+)[ \\t]+archived[ \\t]+conversations?([.。]?)$",
+      "flags": "i",
+      "replacement": "永久删除 $1，包含 $2 个活跃对话与 $3 个已归档对话。",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0166",
+      "keys": [
+        "permanently",
+        "__other__"
+      ],
+      "pattern": "^(?:Permanently delete|永久删除)[ \\t]+(\\S(?:[^\\r\\n]*?\\S)?)[ \\t]+(?:including|包括|包含)[ \\t]+(\\d+)[ \\t]+active[ \\t]+conversations?([.。]?)$",
+      "flags": "i",
+      "replacement": "永久删除 $1，包含 $2 个活跃对话。",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0167",
+      "keys": [
+        "permanently",
+        "__other__"
+      ],
+      "pattern": "^(?:Permanently delete|永久删除)[ \\t]+(\\S(?:[^\\r\\n]*?\\S)?)[ \\t]+(?:including|包括|包含)[ \\t]+(\\d+)[ \\t]+archived[ \\t]+conversations?([.。]?)$",
+      "flags": "i",
+      "replacement": "永久删除 $1，包含 $2 个已归档对话。",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0168",
+      "keys": null,
+      "pattern": "^(?:(?:including|包括|包含)\\s+)?(\\d+)\\s+active\\s+conversations?\\s+and\\s+(\\d+)\\s+archived\\s+conversations?([.。]?)$",
+      "flags": "i",
+      "replacement": "包含 $1 个活跃对话与 $2 个已归档对话。",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0169",
+      "keys": [
+        "__digit__"
+      ],
+      "pattern": "^(\\d+)\\s+active\\s+conversations?([.。]?)$",
+      "flags": "i",
+      "replacement": "$1 个活跃对话。",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0170",
+      "keys": [
+        "__digit__"
+      ],
+      "pattern": "^(\\d+)\\s+archived\\s+conversations?([.。]?)$",
+      "flags": "i",
+      "replacement": "$1 个已归档对话。",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0171",
+      "keys": [
+        "reconnecting"
+      ],
+      "pattern": "^Reconnecting to (.+?)(?:\\.{1,3}|[…⋯])?$",
+      "flags": "i",
+      "replacement": "正在重新连接到 $1…",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0172",
+      "keys": [
+        "disconnected"
+      ],
+      "pattern": "^Disconnected from (.+?)$",
+      "flags": "i",
+      "replacement": "已断开与 $1 的连接",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0173",
+      "keys": [
+        "agents"
+      ],
+      "pattern": "^Agents keep running on (.+?) unless its server stopped\\.?$",
+      "flags": "i",
+      "replacement": "智能体将在 $1 上继续运行（除非其服务端已停止）。",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0174",
+      "keys": [
+        "agents"
+      ],
+      "pattern": "^Agents keep running on (.+?)\\.?$",
+      "flags": "i",
+      "replacement": "智能体将在 $1 上继续运行。",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0175",
+      "keys": [
+        "stop"
+      ],
+      "pattern": "^Stop the Antigravity server on (.+?)\\?$",
+      "flags": "i",
+      "replacement": "停止 $1 上的 Antigravity 服务端？",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0176",
+      "keys": [
+        "send"
+      ],
+      "pattern": "^Send\\s+all\\s*\\((\\d+)\\)$",
+      "flags": "i",
+      "replacement": "全部发送 ($1)",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0177",
+      "keys": [
+        "__digit__"
+      ],
+      "pattern": "^(\\d+)\\s+models\\s+selected$",
+      "flags": "i",
+      "replacement": "已选择 $1 个模型",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0178",
+      "keys": [
+        "__other__"
+      ],
+      "pattern": "^\\+(\\d+)\\s+attachments?$",
+      "flags": "i",
+      "replacement": "+$1 个附件",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0179",
+      "keys": [
+        "send"
+      ],
+      "pattern": "^Send\\s+now:\\s*(.+)$",
+      "flags": "i",
+      "replacement": "立即发送：$1",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0180",
+      "keys": [
+        "view"
+      ],
+      "pattern": "^View\\s+Diff\\s+for\\s+(.+)$",
+      "flags": "i",
+      "replacement": "查看 $1 的差异",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0181",
+      "keys": [
+        "there"
+      ],
+      "pattern": "^There was an error determining the code changes that this undo action will make:\\s*(.+)$",
+      "flags": "i",
+      "replacement": "确定此撤销操作将产生的代码更改时出错：$1",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0182",
+      "keys": [
+        "edit"
+      ],
+      "pattern": "^Edit side question title:\\s*(.+)$",
+      "flags": "i",
+      "replacement": "编辑侧边提问标题：$1",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0183",
+      "keys": [
+        "monthly"
+      ],
+      "pattern": "^Monthly on the\\s+(\\d+)(?:st|nd|rd|th)\\s+at\\s+(.+)$",
+      "flags": "i",
+      "replacement": "每月 $1 日 $2",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0184",
+      "keys": [
+        "not"
+      ],
+      "pattern": "^Not connected to (.+?)$",
+      "flags": "i",
+      "replacement": "未连接到 $1",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0185",
+      "keys": [
+        "compacting"
+      ],
+      "pattern": "^Compacting\\s*·\\s*(.+)$",
+      "flags": "i",
+      "replacement": "正在压缩上下文 · $1",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0186",
+      "keys": [
+        "using"
+      ],
+      "pattern": "^Using browser\\s*\\((\\d+s)\\)$",
+      "flags": "i",
+      "replacement": "正在使用浏览器 ($1)",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0187",
+      "keys": [
+        "marked"
+      ],
+      "pattern": "^Marked\\s+(\\d+)\\s+conversations?\\s+as\\s+read$",
+      "flags": "i",
+      "replacement": "已将 $1 个对话标为已读",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0188",
+      "keys": [
+        "__digit__"
+      ],
+      "pattern": "^(\\d+)\\s+pinned\\s+conversations?$",
+      "flags": "i",
+      "replacement": "$1 个置顶对话",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0189",
+      "keys": [
+        "detached"
+      ],
+      "pattern": "^Detached at\\s+(.+)$",
+      "flags": "i",
+      "replacement": "游离于 $1",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0190",
+      "keys": [
+        "branch"
+      ],
+      "pattern": "^Branch,\\s*current:\\s*(.+)$",
+      "flags": "i",
+      "replacement": "分支，当前：$1",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0191",
+      "keys": [
+        "no"
+      ],
+      "pattern": "^No handlers configured for\\s+(.+)$",
+      "flags": "i",
+      "replacement": "尚未为 $1 配置处理程序",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0192",
+      "keys": [
+        "add"
+      ],
+      "pattern": "^Add New Handler to\\s+(.+)$",
+      "flags": "i",
+      "replacement": "向 $1 添加新处理程序",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0193",
+      "keys": null,
+      "pattern": "^(.*\\S)\\s+plugin for Antigravity$",
+      "flags": "i",
+      "replacement": "Antigravity 的 $1 插件",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0194",
+      "keys": [
+        "the"
+      ],
+      "pattern": "^The first (.+) tool call opens a browser window to authorize your workspace[.。]?$",
+      "flags": "i",
+      "replacement": "首次调用 $1 工具时会打开浏览器窗口以授权你的工作区。",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0195",
+      "keys": [
+        "see"
+      ],
+      "pattern": "^See\\s+(\\d+)\\s+more$",
+      "flags": "i",
+      "replacement": "查看其余 $1 项",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0196",
+      "keys": [
+        "__digit__"
+      ],
+      "pattern": "^(\\d+)\\s+(?:tools?|工具)\\s+enabled$",
+      "flags": "i",
+      "replacement": "已启用 $1 个工具",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0197",
+      "keys": [
+        "last"
+      ],
+      "pattern": "^Last\\s+(\\d+)\\s+days?$",
+      "flags": "i",
+      "replacement": "最近 $1 天",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0198",
+      "keys": [
+        "last"
+      ],
+      "pattern": "^Last\\s+(\\d+)\\s+hours?$",
+      "flags": "i",
+      "replacement": "最近 $1 小时",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0199",
+      "keys": [
+        "show"
+      ],
+      "pattern": "^Show\\s+(\\d+)\\s+breakdowns?$",
+      "flags": "i",
+      "replacement": "显示 $1 项明细",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0200",
+      "keys": [
+        "ran"
+      ],
+      "pattern": "^Ran\\s+命令:\\s*(.+)$",
+      "flags": "i",
+      "replacement": "已运行命令: $1",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0201",
+      "keys": [
+        "running"
+      ],
+      "pattern": "^Running\\s+命令:\\s*(.+)$",
+      "flags": "i",
+      "replacement": "正在运行命令: $1",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0202",
+      "keys": [
+        "ran"
+      ],
+      "pattern": "^Ran\\s+(\\d+)\\s*(?:commands|命令)$",
+      "flags": "i",
+      "replacement": "已运行 $1 条命令",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0203",
+      "keys": [
+        "running"
+      ],
+      "pattern": "^Running\\s+(\\d+)\\s*(?:commands|命令)$",
+      "flags": "i",
+      "replacement": "正在运行 $1 条命令",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0204",
+      "keys": [
+        "explored"
+      ],
+      "pattern": "^Explored\\s+(\\d+)\\s+files?,\\s*ran\\s+(\\d+)\\s+commands?$",
+      "flags": "i",
+      "replacement": "已探索 $1 个文件，已执行 $2 条命令",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0205",
+      "keys": [
+        "exploring"
+      ],
+      "pattern": "^Exploring\\s+(\\d+)\\s+files?,\\s*running\\s+(\\d+)\\s+commands?$",
+      "flags": "i",
+      "replacement": "正在探索 $1 个文件，正在运行 $2 条命令",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0206",
+      "keys": [
+        "ran"
+      ],
+      "pattern": "^Ran\\s+(\\d+)\\s+commands?$",
+      "flags": "i",
+      "replacement": "已运行 $1 条命令",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0207",
+      "keys": [
+        "running"
+      ],
+      "pattern": "^Running\\s+(\\d+)\\s+commands?$",
+      "flags": "i",
+      "replacement": "正在运行 $1 条命令",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0208",
+      "keys": [
+        "explored"
+      ],
+      "pattern": "^Explored\\s+(\\d+)\\s+files?$",
+      "flags": "i",
+      "replacement": "已探索 $1 个文件",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0209",
+      "keys": [
+        "exploring"
+      ],
+      "pattern": "^Exploring\\s+(\\d+)\\s+files?$",
+      "flags": "i",
+      "replacement": "正在探索 $1 个文件",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0210",
+      "keys": [
+        "edited"
+      ],
+      "pattern": "^Edited\\s+(\\d+)\\s+files?$",
+      "flags": "i",
+      "replacement": "已编辑 $1 个文件",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0211",
+      "keys": [
+        "editing"
+      ],
+      "pattern": "^Editing\\s+(\\d+)\\s+files?$",
+      "flags": "i",
+      "replacement": "正在编辑 $1 个文件",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0212",
+      "keys": [
+        "edited"
+      ],
+      "pattern": "^Edited\\s+(\\d+)\\s+artifacts?$",
+      "flags": "i",
+      "replacement": "已编辑 $1 个产物",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0213",
+      "keys": [
+        "editing"
+      ],
+      "pattern": "^Editing\\s+(\\d+)\\s+artifacts?$",
+      "flags": "i",
+      "replacement": "正在编辑 $1 个产物",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0214",
+      "keys": [
+        "ran"
+      ],
+      "pattern": "^Ran\\s+command:\\s*(.+)$",
+      "flags": "i",
+      "replacement": "已运行命令: $1",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0215",
+      "keys": [
+        "running"
+      ],
+      "pattern": "^Running\\s+command:\\s*(.+)$",
+      "flags": "i",
+      "replacement": "正在运行命令: $1",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0216",
+      "keys": [
+        "waiting"
+      ],
+      "pattern": "^Waiting for command completion \\(up to (\\d+) seconds\\)$",
+      "flags": "i",
+      "replacement": "等待命令执行完成（最多 $1 秒）",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0217",
+      "keys": [
+        "canceled"
+      ],
+      "pattern": "^Canceled edit to (.+)$",
+      "flags": "i",
+      "replacement": "已取消对 $1 的编辑",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0218",
+      "keys": [
+        "canceled"
+      ],
+      "pattern": "^Canceled creation of (.+)$",
+      "flags": "i",
+      "replacement": "已取消创建 $1",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0219",
+      "keys": [
+        "canceled"
+      ],
+      "pattern": "^Canceled deletion of (.+)$",
+      "flags": "i",
+      "replacement": "已取消删除 $1",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0220",
+      "keys": [
+        "used"
+      ],
+      "pattern": "^Used MCP tool:\\s*(.+)$",
+      "flags": "i",
+      "replacement": "调用 MCP 工具: $1",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0221",
+      "keys": [
+        "used"
+      ],
+      "pattern": "^Used tool:\\s*(.+)$",
+      "flags": "i",
+      "replacement": "调用工具: $1",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0222",
+      "keys": [
+        "generated"
+      ],
+      "pattern": "^Generated image:\\s*(.+)$",
+      "flags": "i",
+      "replacement": "生成图像: $1",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0223",
+      "keys": [
+        "browser"
+      ],
+      "pattern": "^Browser task:\\s*(.+)$",
+      "flags": "i",
+      "replacement": "浏览器任务: $1",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0224",
+      "keys": [
+        "opened"
+      ],
+      "pattern": "^Opened browser:\\s*(.+)$",
+      "flags": "i",
+      "replacement": "已打开浏览器: $1",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0225",
+      "keys": [
+        "read"
+      ],
+      "pattern": "^Read URL:\\s*(.+)$",
+      "flags": "i",
+      "replacement": "读取 URL: $1",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0226",
+      "keys": [
+        "searched"
+      ],
+      "pattern": "^Searched web:\\s*(.+)$",
+      "flags": "i",
+      "replacement": "网页搜索: $1",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0227",
+      "keys": [
+        "invoked"
+      ],
+      "pattern": "^Invoked subagent:\\s*(.+)$",
+      "flags": "i",
+      "replacement": "调用子智能体: $1",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0228",
+      "keys": [
+        "searched"
+      ],
+      "pattern": "^Searched for files:\\s*(.+)$",
+      "flags": "i",
+      "replacement": "搜索文件: $1",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0229",
+      "keys": [
+        "searched"
+      ],
+      "pattern": "^Searched for\\s+\"([^\"]+)\"$",
+      "flags": "i",
+      "replacement": "搜索: \"$1\"",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0230",
+      "keys": [
+        "code"
+      ],
+      "pattern": "^Code search:\\s*(.+)$",
+      "flags": "i",
+      "replacement": "代码搜索: $1",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0231",
+      "keys": [
+        "internal"
+      ],
+      "pattern": "^Internal search:\\s*(.+)$",
+      "flags": "i",
+      "replacement": "内部搜索: $1",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0232",
+      "keys": [
+        "listed"
+      ],
+      "pattern": "^Listed directory\\s+(.+)$",
+      "flags": "i",
+      "replacement": "列出目录: $1",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0233",
+      "keys": [
+        "select"
+      ],
+      "pattern": "^Select model,\\s*current:\\s*(.+)$",
+      "flags": "i",
+      "replacement": "选择模型，当前为: $1",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0234",
+      "keys": [
+        "opens"
+      ],
+      "pattern": "^Opens external link:\\s*(.+)$",
+      "flags": "i",
+      "replacement": "打开外部链接: $1",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0235",
+      "keys": [
+        "send"
+      ],
+      "pattern": "^Send feedback as\\s+(.+)$",
+      "flags": "i",
+      "replacement": "以 $1 身份发送反馈",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0236",
+      "keys": [
+        "see"
+      ],
+      "pattern": "^See all\\s*\\(([^)]+)\\)$",
+      "flags": "i",
+      "replacement": "查看全部 ($1)",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0237",
+      "keys": [
+        "load"
+      ],
+      "pattern": "^Load older messages,\\s*showing\\s+(\\d+)\\s+of\\s+(\\d+)$",
+      "flags": "i",
+      "replacement": "加载历史消息，正在显示 $1 / $2 条",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0238",
+      "keys": [
+        "fold"
+      ],
+      "pattern": "^Fold lines\\s+([0-9-]+)$",
+      "flags": "i",
+      "replacement": "折叠第 $1 行",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0239",
+      "keys": [
+        "installing"
+      ],
+      "pattern": "^Installing into\\s*(.+?)[….]*$",
+      "flags": "i",
+      "replacement": "正在安装到 $1…",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0240",
+      "keys": [
+        "this"
+      ],
+      "pattern": "^This folder belongs to the WSL distro \"([^\"]+)\", but this window is connected to \"([^\"]+)\"\\.?$",
+      "flags": "i",
+      "replacement": "此文件夹属于 WSL 发行版“$1”，但当前窗口连接到“$2”。",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0241",
+      "keys": [
+        "this"
+      ],
+      "pattern": "^This location cannot be opened in WSL:\\s*(.+)$",
+      "flags": "i",
+      "replacement": "无法在 WSL 中打开此位置: $1",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0242",
+      "keys": [
+        "the"
+      ],
+      "pattern": "^The WSL distro \"([^\"]+)\" is no longer installed\\.?$",
+      "flags": "i",
+      "replacement": "WSL 发行版“$1”已不再安装。",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0243",
+      "keys": [
+        "connected"
+      ],
+      "pattern": "^Connected to WSL:\\s*(.+)$",
+      "flags": "i",
+      "replacement": "已连接到 WSL: $1",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0244",
+      "keys": [
+        "thought"
+      ],
+      "pattern": "^Thought (?:for|持续) (.+)$",
+      "flags": "i",
+      "replacement": "思考了 $1",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0245",
+      "keys": [
+        "thinking"
+      ],
+      "pattern": "^Thinking (?:for|持续) (.+)$",
+      "flags": "i",
+      "replacement": "正在思考 $1",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0246",
+      "keys": [
+        "working"
+      ],
+      "pattern": "^Working\\s*·\\s*(\\d+(?:[smhd]|\\s+\\d+[smhd])*)$",
+      "flags": "i",
+      "replacement": "正在处理 · $1",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0247",
+      "keys": [
+        "worked"
+      ],
+      "pattern": "^Worked (?:for|持续) (.+)$",
+      "flags": "i",
+      "replacement": "总耗时 $1",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0248",
+      "keys": [
+        "__digit__"
+      ],
+      "pattern": "^(\\d+) files? changed(.*)$",
+      "flags": "i",
+      "replacement": "$1 个文件已更改$2",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0249",
+      "keys": [
+        "__digit__"
+      ],
+      "pattern": "^(\\d+)\\s+searches?$",
+      "flags": "i",
+      "replacement": "$1 次搜索",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0250",
+      "keys": [
+        "edited"
+      ],
+      "pattern": "^Edited (.*) \\+(\\d+) -(\\d+)$",
+      "flags": "i",
+      "replacement": "编辑 $1 (+$2 -$3)",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0251",
+      "keys": [
+        "show"
+      ],
+      "pattern": "^Show\\s+(\\d+)\\s+more\\s+subagents?$",
+      "flags": "i",
+      "replacement": "显示其余 $1 个子智能体",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0252",
+      "keys": [
+        "__digit__"
+      ],
+      "pattern": "^(\\d+)\\s+hours?\\s+(\\d+)\\s+minutes?$",
+      "flags": "i",
+      "replacement": "$1 小时 $2 分钟",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0253",
+      "keys": [
+        "__digit__"
+      ],
+      "pattern": "^(\\d+)\\s+minutes?$",
+      "flags": "i",
+      "replacement": "$1 分钟",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0254",
+      "keys": [
+        "__digit__"
+      ],
+      "pattern": "^(\\d+)\\s+hours?$",
+      "flags": "i",
+      "replacement": "$1 小时",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0255",
+      "keys": [
+        "__digit__"
+      ],
+      "pattern": "^(\\d+)\\s+days?$",
+      "flags": "i",
+      "replacement": "$1 天",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0256",
+      "keys": [
+        "step"
+      ],
+      "pattern": "^Step (\\d+) \\(([^)]+)\\):?$",
+      "flags": "i",
+      "replacement": "步骤 $1 ($2)：",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0257",
+      "keys": [
+        "__digit__"
+      ],
+      "pattern": "^(\\d+) tools?$",
+      "flags": "",
+      "replacement": "$1 个工具",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0258",
+      "keys": [
+        "turn"
+      ],
+      "pattern": "^Turn (\\d+)$",
+      "flags": "i",
+      "replacement": "第 $1 轮次",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0259",
+      "keys": [
+        "task"
+      ],
+      "pattern": "^Task id \"([^\"]+)\" finished with result:$",
+      "flags": "i",
+      "replacement": "任务 \"$1\" 执行完成：",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0260",
+      "keys": [
+        "tool"
+      ],
+      "pattern": "^Tool is running as a background task with task id: (.+)$",
+      "flags": "i",
+      "replacement": "工具正在后台运行 (任务ID: $1)",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0261",
+      "keys": [
+        "version"
+      ],
+      "pattern": "^Version\\s+(v?\\d+(?:\\.\\d+)*(?:-[0-9A-Za-z.-]+)?(?:\\+[0-9A-Za-z.-]+)?(?:\\s*\\([0-9A-Za-z._+-]+\\))?)$",
+      "flags": "i",
+      "replacement": "版本 $1",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0262",
+      "keys": [
+        "updated"
+      ],
+      "pattern": "^Updated (\\d+) plugins?; (\\d+) paused to review changes$",
+      "flags": "",
+      "replacement": "已更新 $1 个插件；$2 个已暂停以供审查更改",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0263",
+      "keys": [
+        "updated"
+      ],
+      "pattern": "^Updated (\\d+) plugins?$",
+      "flags": "",
+      "replacement": "已更新 $1 个插件",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0264",
+      "keys": [
+        "updated"
+      ],
+      "pattern": "^Updated (\\d+) of (\\d+), (\\d+) failed:\\s*(.+)$",
+      "flags": "",
+      "replacement": "已更新 $1 个（共 $2 个），$3 个失败：$4",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0265",
+      "keys": [
+        "updated"
+      ],
+      "pattern": "^Updated (\\d+) sites?; couldn['’]t import ([^\\r\\n]{1,200})\\.$",
+      "flags": "",
+      "replacement": "已更新 $1 个站点；无法导入 $2。",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0266",
+      "keys": [
+        "updated"
+      ],
+      "pattern": "^Updated (\\d+) sites?\\.\\s*No cookies found for ([^\\r\\n]{1,200}) in Chrome\\.$",
+      "flags": "",
+      "replacement": "已更新 $1 个站点。在 Chrome 中未找到 $2 的 Cookie。",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0267",
+      "keys": [
+        "updated"
+      ],
+      "pattern": "^Updated (\\d+) sites?\\.$",
+      "flags": "",
+      "replacement": "已更新 $1 个站点。",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0268",
+      "keys": [
+        "updated"
+      ],
+      "pattern": "^Updated ([^\\r\\n]{1,100}); paused to review changes$",
+      "flags": "",
+      "replacement": "已更新“$1”；已暂停以供审查更改",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0269",
+      "keys": [
+        "updated"
+      ],
+      "pattern": "^Updated ([^\\r\\n]{1,100}) to (v?\\d[\\w.-]{0,30})$",
+      "flags": "",
+      "replacement": "已将“$1”更新至 $2",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0270",
+      "keys": [
+        "updated"
+      ],
+      "pattern": "^Updated in ([^\\r\\n]{1,120})$",
+      "flags": "",
+      "replacement": "已在 $1 中更新",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0271",
+      "keys": [
+        "updated"
+      ],
+      "pattern": "^Updated with ([^\\r\\n]{1,120})$",
+      "flags": "",
+      "replacement": "已随 $1 一同更新",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0272",
+      "keys": [
+        "models"
+      ],
+      "pattern": "^Models within this group:\\s*(.*)$",
+      "flags": "i",
+      "replacement": "本组内的模型：$1",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0273",
+      "keys": [
+        "__other__"
+      ],
+      "pattern": "^([^,]+),\\s*voice\\s+(\\d+)\\s+of\\s+(\\d+)$",
+      "flags": "i",
+      "replacement": "$1，第 $2 / $3 个音色",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0274",
+      "keys": [
+        "retrying"
+      ],
+      "pattern": "^Retrying transcription \\(attempt (\\d+)\\)[.…]*$",
+      "flags": "i",
+      "replacement": "正在重试转写（第 $1 次尝试）…",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0275",
+      "keys": [
+        "agent"
+      ],
+      "pattern": "^Agent:\\s*([^.\\r\\n]{1,60})\\.\\s*Change it in the model menu\\.?$",
+      "flags": "i",
+      "replacement": "智能体：$1。请在模型菜单中更改。",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0276",
+      "keys": [
+        "hidden"
+      ],
+      "pattern": "^Hidden by policy \\((.+)\\)\\.?$",
+      "flags": "i",
+      "replacement": "已按策略隐藏（$1）。",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0277",
+      "keys": [
+        "__digit__"
+      ],
+      "pattern": "^(\\d+)\\s+cookies?$",
+      "flags": "i",
+      "replacement": "$1 个 Cookie",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0278",
+      "keys": [
+        "delete"
+      ],
+      "pattern": "^Delete cookies for\\s+(.+)$",
+      "flags": "i",
+      "replacement": "删除 $1 的 Cookie",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0279",
+      "keys": [
+        "deleted"
+      ],
+      "pattern": "^Deleted cookies for\\s+(.+)$",
+      "flags": "i",
+      "replacement": "已删除 $1 的 Cookie",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0280",
+      "keys": [
+        "showing"
+      ],
+      "pattern": "^Showing latest\\s+(\\d+)\\s+browser steps$",
+      "flags": "i",
+      "replacement": "正在显示最近 $1 个浏览器步骤",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0281",
+      "keys": [
+        "the"
+      ],
+      "pattern": "^The preview did not respond on port\\s+(\\d+)\\.?$",
+      "flags": "i",
+      "replacement": "端口 $1 上的预览未响应。",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0282",
+      "keys": [
+        "nothing"
+      ],
+      "pattern": "^Nothing is running on port\\s+(\\d+)\\.?$",
+      "flags": "i",
+      "replacement": "端口 $1 上没有正在运行的服务",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0283",
+      "keys": [
+        "add"
+      ],
+      "pattern": "^Add bundle installs (\\d+) plugins?;\\s*the ones you already have stay as they are\\.?$",
+      "flags": "i",
+      "replacement": "点击“添加组合包”将安装 $1 个插件；已安装的插件将保持不变。",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0284",
+      "keys": [
+        "add"
+      ],
+      "pattern": "^Add bundle installs (\\d+) plugins?\\.?$",
+      "flags": "i",
+      "replacement": "点击“添加组合包”将安装 $1 个插件。",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0285",
+      "keys": [
+        "add"
+      ],
+      "pattern": "^Add bundle\\s+(?!installs\\b)(.+)$",
+      "flags": "i",
+      "replacement": "添加组合包 $1",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0286",
+      "keys": [
+        "adding"
+      ],
+      "pattern": "^Adding plugins from\\s+(.+)$",
+      "flags": "i",
+      "replacement": "正在从 $1 添加插件",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0287",
+      "keys": [
+        "added"
+      ],
+      "pattern": "^Added[ \\t]+(\\S(?:[^\\r\\n]*?\\S)?)[ \\t]+and installed[ \\t]+(\\d+)[ \\t]+plugins?\\.?$",
+      "flags": "i",
+      "replacement": "已添加 $1 并安装 $2 个插件。",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0288",
+      "keys": [
+        "__digit__"
+      ],
+      "pattern": "^(\\d+)\\s+plugins?,\\s*all already installed\\.\\s*Adding the bundle installs plugins it gains later\\.?$",
+      "flags": "i",
+      "replacement": "共 $1 个插件，均已安装。添加此组合包后，未来新增的插件将自动安装。",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0289",
+      "keys": [
+        "__digit__"
+      ],
+      "pattern": "^(\\d+)\\s+plugins?\\.\\s*Adding the bundle installs plugins it gains later\\.?$",
+      "flags": "i",
+      "replacement": "共 $1 个插件。添加此组合包后，未来新增的插件将自动安装。",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0290",
+      "keys": [
+        "__digit__"
+      ],
+      "pattern": "^(\\d+)\\s+plugins?\\.\\s*Add bundle installs\\s+(\\d+);\\s*the ones you already have stay as they are\\.?$",
+      "flags": "i",
+      "replacement": "共 $1 个插件。点击“添加组合包”将安装其余 $2 个；已安装的插件保持不变。",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0291",
+      "keys": [
+        "__digit__"
+      ],
+      "pattern": "^(\\d+)\\s+plugins?\\.\\s*Disabling or removing the bundle applies only to the ones it installed\\.?$",
+      "flags": "i",
+      "replacement": "共 $1 个插件。禁用或移除组合包仅影响由该组合包安装的插件。",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0292",
+      "keys": [
+        "plan"
+      ],
+      "pattern": "^Plan,\\s*(\\d+)\\s+of\\s+(\\d+)\\s+steps done$",
+      "flags": "i",
+      "replacement": "计划：已完成 $1 / $2 步",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0293",
+      "keys": [
+        "side"
+      ],
+      "pattern": "^Side question \\(conversation ([^)]+)\\):\\s*(.+)$",
+      "flags": "i",
+      "replacement": "侧边提问（对话 $1）：$2",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0294",
+      "keys": [
+        "you"
+      ],
+      "pattern": "^You're signing in on\\s+(.+?)\\.\\s*Your sign-in stays on that machine\\.?$",
+      "flags": "i",
+      "replacement": "你正在 $1 上登录。登录状态将保存在该机器上。",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0295",
+      "keys": [
+        "connecting"
+      ],
+      "pattern": "^Connecting to\\s+(?!the\\s+live\\s+preview\\b|language\\s+server\\b)(.+?)[.…]*$",
+      "flags": "i",
+      "replacement": "正在连接到 $1…",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0296",
+      "keys": [
+        "this"
+      ],
+      "pattern": "^This window's agents, files, and terminals are on\\s+(.+?)\\.?$",
+      "flags": "i",
+      "replacement": "此窗口的智能体、文件与终端均运行在 $1 上。",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0297",
+      "keys": [
+        "__digit__"
+      ],
+      "pattern": "^(\\d+)\\s+hidden\\s+hosts?$",
+      "flags": "i",
+      "replacement": "$1 个已隐藏的主机",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0298",
+      "keys": [
+        "ssh"
+      ],
+      "pattern": "^SSH Config \\((.+)\\)$",
+      "flags": "i",
+      "replacement": "SSH 配置 ($1)",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0299",
+      "keys": [
+        "browser"
+      ],
+      "pattern": "^Browser tools run on\\s+(.+?),\\s*the SSH host this window is connected to,\\s*and Chrome there isn't accepting remote debugging\\.\\s*Complete these steps on\\s+(.+?),\\s*not on this computer:$",
+      "flags": "i",
+      "replacement": "浏览器工具运行在当前窗口连接的 SSH 主机 $1 上，而该主机上的 Chrome 尚未开启远程调试。请在 $2（而非本机）上完成以下步骤：",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0300",
+      "keys": [
+        "telemetry"
+      ],
+      "pattern": "^Telemetry is disabled for enterprise and Google Cloud plans\\. ([^\\r\\n]{1,80}) does not collect any of your prompts, content, or model responses, but still collects general usage patterns \\(e\\.g\\., feature adoption, active user counts\\)\\.$",
+      "flags": "",
+      "replacement": "企业版和 Google Cloud 方案已停用遥测。$1 不会收集您的提示词、内容或模型回复，但仍会收集功能使用情况、活跃用户数等总体使用数据。",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0301",
+      "keys": [
+        "telemetry"
+      ],
+      "pattern": "^Telemetry is turned off for your account\\.\\s+This means\\s+(.+?)\\s+does not collect any of your prompts,\\s*content,\\s*or model responses,\\s*but will still collect general usage patterns\\s*\\(e\\.g\\.,\\s*feature adoption,\\s*active user counts\\)\\.?$",
+      "flags": "i",
+      "replacement": "您的账户已关闭遥测功能。这意味着 $1 不会收集您的任何提示词、内容或模型回复，但仍会收集常规使用模式（例如功能采用率、活跃用户数）。",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0302",
+      "keys": [
+        "relaunch"
+      ],
+      "pattern": "^Relaunch (.+?) to finish Screen Recording\\.$",
+      "flags": "i",
+      "replacement": "重启 $1 以完成屏幕录制权限配置。",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0303",
+      "keys": [
+        "__digit__"
+      ],
+      "pattern": "^(\\d+)\\s+agents?\\s+working,\\s*live preview unavailable$",
+      "flags": "i",
+      "replacement": "$1 个智能体正在工作，实时预览不可用",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0304",
+      "keys": [
+        "please"
+      ],
+      "pattern": "^Please retry:\\s*(.+)$",
+      "flags": "",
+      "replacement": "请重试：$1",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0305",
+      "keys": [
+        "sent"
+      ],
+      "pattern": "^Sent response:\\s*(.+)$",
+      "flags": "",
+      "replacement": "已发送回复：$1",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0306",
+      "keys": [
+        "skipped"
+      ],
+      "pattern": "^Skipped:\\s*(.+)$",
+      "flags": "",
+      "replacement": "已跳过：$1",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0307",
+      "keys": [
+        "skipped"
+      ],
+      "pattern": "^Skipped\\s+(.+)$",
+      "flags": "",
+      "replacement": "已跳过：$1",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0308",
+      "keys": [
+        "open"
+      ],
+      "pattern": "^Open Subagent:\\s*(.+)$",
+      "flags": "",
+      "replacement": "打开子智能体：$1",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0309",
+      "keys": [
+        "no"
+      ],
+      "pattern": "^No visible messages in last (\\d+) steps\\. Activate Load older messages to continue\\.$",
+      "flags": "i",
+      "replacement": "最近 $1 步中没有可见消息，激活“加载更早的消息”以继续。",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0310",
+      "keys": [
+        "no"
+      ],
+      "pattern": "^No messages in last (\\d+) steps, load older, showing (\\d+) of (\\d+)$",
+      "flags": "i",
+      "replacement": "最近 $1 步中没有消息，可加载更早消息（当前显示 $2 / $3 条）",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0311",
+      "keys": [
+        "select"
+      ],
+      "pattern": "^Select Sidebar Item (\\d+)$",
+      "flags": "i",
+      "replacement": "选择侧边栏第 $1 项",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0312",
+      "keys": [
+        "more"
+      ],
+      "pattern": "^More options for (.+)$",
+      "flags": "",
+      "replacement": "$1 的更多选项",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0313",
+      "keys": [
+        "open"
+      ],
+      "pattern": "^Open image (\\d+) of (\\d+)$",
+      "flags": "i",
+      "replacement": "打开第 $1 张图片（共 $2 张）",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0314",
+      "keys": [
+        "image"
+      ],
+      "pattern": "^Image (\\d+)$",
+      "flags": "i",
+      "replacement": "图片 $1",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0315",
+      "keys": [
+        "show"
+      ],
+      "pattern": "^Show (\\d+) More$",
+      "flags": "i",
+      "replacement": "显示其余 $1 项",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0316",
+      "keys": [
+        "line"
+      ],
+      "pattern": "^Line (\\d+) → (\\d+)$",
+      "flags": "",
+      "replacement": "第 $1 → $2 行",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0317",
+      "keys": [
+        "yes"
+      ],
+      "pattern": "^Yes,\\s+allow downloads from (.+?) for this run$",
+      "flags": "i",
+      "replacement": "是，本次运行允许从 $1 下载",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0318",
+      "keys": [
+        "yes"
+      ],
+      "pattern": "^Yes,\\s+save rule for (.+?) in this conversation$",
+      "flags": "i",
+      "replacement": "是，在当前对话中为 $1 保存规则",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0319",
+      "keys": [
+        "yes"
+      ],
+      "pattern": "^Yes,\\s+allow downloads from (.+?) in this conversation$",
+      "flags": "i",
+      "replacement": "是，在当前对话中允许从 $1 下载",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0320",
+      "keys": [
+        "yes"
+      ],
+      "pattern": "^Yes,\\s+and always allow (.+?) in this conversation$",
+      "flags": "i",
+      "replacement": "是，并在当前对话中始终允许 $1",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0321",
+      "keys": [
+        "yes"
+      ],
+      "pattern": "^Yes,\\s+allow (.+?) in this conversation$",
+      "flags": "i",
+      "replacement": "是，在当前对话中允许 $1",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0322",
+      "keys": [
+        "yes"
+      ],
+      "pattern": "^Yes,\\s+save rule for (.+?) globally$",
+      "flags": "i",
+      "replacement": "是，全局保存 $1 的规则",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0323",
+      "keys": [
+        "yes"
+      ],
+      "pattern": "^Yes,\\s+always allow downloads from (.+)$",
+      "flags": "i",
+      "replacement": "是，始终允许从 $1 下载",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0324",
+      "keys": [
+        "yes"
+      ],
+      "pattern": "^Yes,\\s+always allow (.+)$",
+      "flags": "i",
+      "replacement": "是，始终允许 $1",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0325",
+      "keys": [
+        "yes"
+      ],
+      "pattern": "^Yes,\\s+and always allow (.+)$",
+      "flags": "i",
+      "replacement": "是，并始终允许 $1",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0326",
+      "keys": [
+        "conflicts"
+      ],
+      "pattern": "^Conflicts with your configured Ask permission:\\s*(.+)$",
+      "flags": "i",
+      "replacement": "与您配置的询问权限冲突：$1",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0327",
+      "keys": [
+        "requires"
+      ],
+      "pattern": "^Requires manual confirmation:\\s*(.+)$",
+      "flags": "i",
+      "replacement": "需要人工确认：$1",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0328",
+      "keys": [
+        "allow"
+      ],
+      "pattern": "^Allow this plugin to ([^\\r\\n?]{1,160})\\?$",
+      "flags": "",
+      "replacement": "允许此插件执行“$1”吗？",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0329",
+      "keys": [
+        "recursively"
+      ],
+      "pattern": "^Recursively\\s+deleting\\s+the\\s+pre-existing\\s+directory\\s+(.+?)\\s+permanently\\s+destroys\\s+files\\s+outside\\s+the\\s+workspace\\s+that\\s+cannot\\s+be\\s+locally\\s+recovered\\.?$",
+      "flags": "i",
+      "replacement": "递归删除已有目录 $1 将永久销毁工作区外且无法在本地恢复的文件。",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0330",
+      "keys": [
+        "requesting"
+      ],
+      "pattern": "^Requesting permission to run \\(unsandboxed\\)\\s+(.+)$",
+      "flags": "i",
+      "replacement": "正在请求在沙盒外运行权限：$1",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0331",
+      "keys": [
+        "__digit__"
+      ],
+      "pattern": "^(\\d+)\\s+of\\s+(\\d+)\\s+tasks?\\s+done$",
+      "flags": "i",
+      "replacement": "$1 / $2 项任务已完成",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0332",
+      "keys": [
+        "show"
+      ],
+      "pattern": "^Show\\s+(\\d+)\\s+earlier\\s+posts?\\s*\\((\\d+)\\s+older\\)$",
+      "flags": "i",
+      "replacement": "显示 $1 条更早动态（共 $2 条更早）",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0333",
+      "keys": [
+        "loading"
+      ],
+      "pattern": "^Loading\\s+earlier\\s+posts?(?:…|\\.\\.\\.)\\s*\\((\\d+)\\s+older\\)$",
+      "flags": "i",
+      "replacement": "正在加载更早动态…（共 $1 条更早）",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0334",
+      "keys": [
+        "retry"
+      ],
+      "pattern": "^Retry\\s+loading\\s+(\\d+)\\s+earlier\\s+posts?$",
+      "flags": "i",
+      "replacement": "重试加载 $1 条更早动态",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0335",
+      "keys": [
+        "showing"
+      ],
+      "pattern": "^Showing\\s+latest\\s+(\\d+)\\s+of\\s+(\\d+)\\s+posts?$",
+      "flags": "i",
+      "replacement": "当前显示最新 $1 / $2 条动态",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0336",
+      "keys": [
+        "read"
+      ],
+      "pattern": "^read\\s+#(\\d+)$",
+      "flags": "i",
+      "replacement": "已读至 #$1",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0337",
+      "keys": [
+        "last"
+      ],
+      "pattern": "^Last\\s+change:\\s*(.+)$",
+      "flags": "",
+      "replacement": "最近变更：$1",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0338",
+      "keys": [
+        "the"
+      ],
+      "pattern": "^The\\s+narrator\\s+\\(([^)]+)\\)\\s+was\\s+stopped\\.\\s+Ask\\s+the\\s+coordinator\\s+to\\s+add\\s+a\\s+new\\s+one\\s+\\(([^)]+)\\)\\.?$",
+      "flags": "",
+      "replacement": "旁白（$1）已停止。请让协调器添加新的旁白（$2）。",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0339",
+      "keys": [
+        "the"
+      ],
+      "pattern": "^The\\s+narrator['’]s\\s+last\\s+step\\s+failed:\\s*(.+)$",
+      "flags": "",
+      "replacement": "旁白上一步执行失败：$1",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0340",
+      "keys": [
+        "the"
+      ],
+      "pattern": "^the\\s+narrator['’]s\\s+view\\s+failed\\s+\\((.+)\\)$",
+      "flags": "i",
+      "replacement": "旁白视图加载失败（$1）",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0341",
+      "keys": null,
+      "pattern": "^#([A-Za-z0-9_.-]+)\\s+is\\s+archived:\\s+this\\s+addresses\\s+nobody$",
+      "flags": "",
+      "replacement": "#$1 已归档：此提及不会通知任何人",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0342",
+      "keys": [
+        "everyone"
+      ],
+      "pattern": "^Everyone\\s+in\\s+#([A-Za-z0-9_.-]+)$",
+      "flags": "",
+      "replacement": "#$1 中的所有人",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0343",
+      "keys": [
+        "__digit__"
+      ],
+      "pattern": "^(\\d+)\\s+threads?\\s+open$",
+      "flags": "i",
+      "replacement": "$1 个线程进行中",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0344",
+      "keys": [
+        "__digit__"
+      ],
+      "pattern": "^(\\d+)\\s+waiting\\s+on\\s+@([A-Za-z0-9_.-]+)$",
+      "flags": "",
+      "replacement": "$1 项正在等待 @$2",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0345",
+      "keys": [
+        "up"
+      ],
+      "pattern": "^Up\\s+next\\s+·\\s+(\\d+)$",
+      "flags": "",
+      "replacement": "接下来 · $1",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0346",
+      "keys": [
+        "waiting"
+      ],
+      "pattern": "^Waiting\\s+on\\s+@([A-Za-z0-9_.-]+)$",
+      "flags": "",
+      "replacement": "等待 @$1",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0347",
+      "keys": [
+        "waiting"
+      ],
+      "pattern": "^Waiting\\s+on\\s+(\\d+)$",
+      "flags": "",
+      "replacement": "等待 $1 位成员",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0348",
+      "keys": [
+        "working"
+      ],
+      "pattern": "^Working\\s+for\\s+@([A-Za-z0-9_.-]+)$",
+      "flags": "",
+      "replacement": "正在为 @$1 处理",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0349",
+      "keys": [
+        "__digit__"
+      ],
+      "pattern": "^(\\d+)\\s+posts?\\s+since\\s+the\\s+view\\s+was\\s+updated$",
+      "flags": "i",
+      "replacement": "自视图上次更新以来新增了 $1 条动态",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0350",
+      "keys": [
+        "__digit__"
+      ],
+      "pattern": "^(\\d+)\\s+posts?$",
+      "flags": "i",
+      "replacement": "$1 条动态",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0351",
+      "keys": [
+        "open"
+      ],
+      "pattern": "^Open\\s+@([A-Za-z0-9_.-]+)$",
+      "flags": "",
+      "replacement": "打开 @$1",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0352",
+      "keys": [
+        "go"
+      ],
+      "pattern": "^Go\\s+to\\s+#(\\d+)\\s+on\\s+the\\s+Board$",
+      "flags": "",
+      "replacement": "跳转到看板 #$1",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0353",
+      "keys": [
+        "posted"
+      ],
+      "pattern": "^Posted\\s+in\\s+#([A-Za-z0-9_.-]+);\\s+click\\s+to\\s+show\\s+only\\s+#([A-Za-z0-9_.-]+)$",
+      "flags": "",
+      "replacement": "发布于 #$1；点击仅查看 #$2",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0354",
+      "keys": [
+        "exporting"
+      ],
+      "pattern": "^Exporting\\s+(\\d+)%$",
+      "flags": "",
+      "replacement": "正在导出 $1%",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0355",
+      "keys": [
+        "exported"
+      ],
+      "pattern": "^Exported[ \\t]+(\\S(?:[^\\r\\n]*?\\S)?)[ \\t]+\\((.+)\\)$",
+      "flags": "",
+      "replacement": "已导出 $1（$2）",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0356",
+      "keys": [
+        "gif"
+      ],
+      "pattern": "^GIF\\s+ready\\s+\\((.+)\\)\\s+—\\s+right-click\\s+image\\s+to\\s+save\\.$",
+      "flags": "",
+      "replacement": "GIF 已就绪（$1）— 右键图片即可保存。",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0357",
+      "keys": [
+        "rendering"
+      ],
+      "pattern": "^Rendering\\s+(.+?)…$",
+      "flags": "",
+      "replacement": "正在渲染 $1…",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0358",
+      "keys": [
+        "download"
+      ],
+      "pattern": "^Download\\s+(.+\\.gif)$",
+      "flags": "i",
+      "replacement": "下载 $1",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0359",
+      "keys": [
+        "__digit__"
+      ],
+      "pattern": "^(\\d+)\\s+frames?\\s+·\\s+(.+)$",
+      "flags": "i",
+      "replacement": "$1 帧 · $2",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0360",
+      "keys": [
+        "narrator"
+      ],
+      "pattern": "^Narrator\\s+read\\s+up\\s+to\\s+#(\\d+)\\s+of\\s+(\\d+)$",
+      "flags": "",
+      "replacement": "旁白已阅读至 #$1 / $2",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0361",
+      "keys": [
+        "opening"
+      ],
+      "pattern": "^Opening\\s+(.+?)'s\\s+conversation\\s+needs\\s+the\\s+app\\.$",
+      "flags": "",
+      "replacement": "打开 $1 的对话需要在客户端内操作。",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0362",
+      "keys": null,
+      "pattern": "^(.*?\\S)\\s+runs\\s+on\\s+(.+?);\\s+open\\s+it\\s+there\\.$",
+      "flags": "",
+      "replacement": "$1 运行在 $2 上，请在对应设备打开。",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0363",
+      "keys": [
+        "now"
+      ],
+      "pattern": "^Now\\s+·\\s+(\\d+)\\s+/\\s+(\\d+)$",
+      "flags": "",
+      "replacement": "现在 · $1 / $2",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0364",
+      "keys": [
+        "resolved"
+      ],
+      "pattern": "^Resolved \"(.+)\"$",
+      "flags": "",
+      "replacement": "已解决“$1”",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0365",
+      "keys": [
+        "revoke"
+      ],
+      "pattern": "^Revoke all:\\s*(.+)$",
+      "flags": "",
+      "replacement": "全部撤销：$1",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0366",
+      "keys": [
+        "revoke"
+      ],
+      "pattern": "^Revoke:\\s*(.+)$",
+      "flags": "",
+      "replacement": "撤销：$1",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0367",
+      "keys": [
+        "all"
+      ],
+      "pattern": "^All (\\d+) will be revoked\\. The plugin will ask before doing this again\\.$",
+      "flags": "",
+      "replacement": "全部 $1 项将被撤销。下次执行此操作前插件将重新询问。",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0368",
+      "keys": [
+        "added"
+      ],
+      "pattern": "^Added MCP server \"(.+)\", but it failed to start:\\s*(.+)$",
+      "flags": "",
+      "replacement": "已添加 MCP 服务器“$1”，但启动失败：$2",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0369",
+      "keys": [
+        "removed"
+      ],
+      "pattern": "^Removed ([^.\\r\\n]{1,80})\\.$",
+      "flags": "",
+      "replacement": "已移除 $1。",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0370",
+      "keys": [
+        "error"
+      ],
+      "pattern": "^Error signing in to MCP server:\\s*(.+)$",
+      "flags": "",
+      "replacement": "登录 MCP 服务器出错：$1",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0371",
+      "keys": [
+        "error"
+      ],
+      "pattern": "^Error starting sign-in:\\s*(.+)$",
+      "flags": "",
+      "replacement": "启动登录失败：$1",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0372",
+      "keys": [
+        "no"
+      ],
+      "pattern": "^No matching languages for \"(.+)\"$",
+      "flags": "",
+      "replacement": "未找到匹配“$1”的语言",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0373",
+      "keys": [
+        "move"
+      ],
+      "pattern": "^Move this conversation to \"(.+)\"\\?$",
+      "flags": "",
+      "replacement": "确定将此对话移动到“$1”吗？",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0374",
+      "keys": [
+        "__digit__"
+      ],
+      "pattern": "^(\\d+) waiting on you$",
+      "flags": "",
+      "replacement": "$1 项正在等待你处理",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0375",
+      "keys": [
+        "sorry"
+      ],
+      "pattern": "^Sorry, this account is ineligible to use (.+)$",
+      "flags": "",
+      "replacement": "抱歉，此账户无权使用 $1",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0376",
+      "keys": [
+        "further"
+      ],
+      "pattern": "^Further action is required to use (.+)$",
+      "flags": "",
+      "replacement": "需要完成进一步操作才能使用 $1",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0377",
+      "keys": [
+        "wants"
+      ],
+      "pattern": "^Wants to run:\\s*(.+)$",
+      "flags": "",
+      "replacement": "请求运行：$1",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0378",
+      "keys": [
+        "minimum"
+      ],
+      "pattern": "^Minimum length is (\\d+)$",
+      "flags": "",
+      "replacement": "最少需要 $1 个字符",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0379",
+      "keys": [
+        "maximum"
+      ],
+      "pattern": "^Maximum length is (\\d+)$",
+      "flags": "",
+      "replacement": "最多允许 $1 个字符",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0380",
+      "keys": [
+        "minimum"
+      ],
+      "pattern": "^Minimum value is (-?\\d+(?:\\.\\d+)?)$",
+      "flags": "",
+      "replacement": "最小值为 $1",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0381",
+      "keys": [
+        "maximum"
+      ],
+      "pattern": "^Maximum value is (-?\\d+(?:\\.\\d+)?)$",
+      "flags": "",
+      "replacement": "最大值为 $1",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0382",
+      "keys": [
+        "select"
+      ],
+      "pattern": "^Select at least (\\d+) items?$",
+      "flags": "",
+      "replacement": "请至少选择 $1 项",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0383",
+      "keys": [
+        "select"
+      ],
+      "pattern": "^Select at most (\\d+) items?$",
+      "flags": "",
+      "replacement": "最多选择 $1 项",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0384",
+      "keys": [
+        "input"
+      ],
+      "pattern": "^Input must match (.+)$",
+      "flags": "",
+      "replacement": "输入内容必须匹配 $1",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0385",
+      "keys": [
+        "dismissed"
+      ],
+      "pattern": "^Dismissed:\\s*(.+)$",
+      "flags": "",
+      "replacement": "已关闭：$1",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0386",
+      "keys": [
+        "dismiss"
+      ],
+      "pattern": "^Dismiss:\\s*(.+)$",
+      "flags": "",
+      "replacement": "关闭：$1",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0387",
+      "keys": [
+        "forked"
+      ],
+      "pattern": "^Forked from (.+)$",
+      "flags": "",
+      "replacement": "分叉自 $1",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0388",
+      "keys": [
+        "open"
+      ],
+      "pattern": "^Open URL in system browser:\\s*(.+)$",
+      "flags": "",
+      "replacement": "在系统浏览器中打开链接：$1",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0389",
+      "keys": [
+        "self"
+      ],
+      "pattern": "^Self \\(([^)\\r\\n]{1,40})\\)$",
+      "flags": "",
+      "replacement": "自身（$1）",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0390",
+      "keys": [
+        "proceed"
+      ],
+      "pattern": "^Proceed with implementation plan and (\\d+) comments?$",
+      "flags": "i",
+      "replacement": "按实施计划继续并附带 $1 条评论",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0391",
+      "keys": [
+        "show"
+      ],
+      "pattern": "^Show (\\d+) earlier steps?$",
+      "flags": "i",
+      "replacement": "显示更早的 $1 个步骤",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0392",
+      "keys": [
+        "turn"
+      ],
+      "pattern": "^Turn (\\d+) of (\\d+)$",
+      "flags": "i",
+      "replacement": "第 $1 / $2 轮次",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0393",
+      "keys": [
+        "go"
+      ],
+      "pattern": "^Go to turn (\\d+) of (\\d+)$",
+      "flags": "i",
+      "replacement": "跳转到第 $1 / $2 轮次",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0394",
+      "keys": [
+        "__digit__"
+      ],
+      "pattern": "^(\\d+) Files? With Changes$",
+      "flags": "i",
+      "replacement": "$1 个已更改文件",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0395",
+      "keys": [
+        "all"
+      ],
+      "pattern": "^All changes since (.+)$",
+      "flags": "",
+      "replacement": "自 $1 以来的所有更改",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0396",
+      "keys": [
+        "push"
+      ],
+      "pattern": "^Push (\\d+) commits? to (.+)$",
+      "flags": "",
+      "replacement": "推送 $1 个提交到 $2",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0397",
+      "keys": [
+        "pushed"
+      ],
+      "pattern": "^Pushed (\\d+) commits? to (.+)\\.$",
+      "flags": "",
+      "replacement": "已推送 $1 个提交到 $2。",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0398",
+      "keys": [
+        "pushed"
+      ],
+      "pattern": "^Pushed to (.+)\\.$",
+      "flags": "",
+      "replacement": "已推送到 $1。",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0399",
+      "keys": [
+        "publish"
+      ],
+      "pattern": "^Publish (.+) to origin$",
+      "flags": "",
+      "replacement": "将 $1 发布到 origin",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0400",
+      "keys": [
+        "published"
+      ],
+      "pattern": "^Published (.+) to origin\\.$",
+      "flags": "",
+      "replacement": "已将 $1 发布到 origin。",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0401",
+      "keys": [
+        "blocked"
+      ],
+      "pattern": "^Blocked navigation to \"(.+)\"$",
+      "flags": "",
+      "replacement": "已拦截前往“$1”的导航",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0402",
+      "keys": [
+        "sign"
+      ],
+      "pattern": "^Sign in from the ([^.!?\\r\\n]{1,40}) panel\\.$",
+      "flags": "",
+      "replacement": "请从 $1 面板登录。",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0403",
+      "keys": [
+        "sign"
+      ],
+      "pattern": "^Sign in to use ([^.!?\\r\\n]{1,40})!$",
+      "flags": "",
+      "replacement": "请登录以使用 $1！",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0404",
+      "keys": [
+        "could"
+      ],
+      "pattern": "^Could not attach folder \"(.+)\":\\s*(.+)$",
+      "flags": "",
+      "replacement": "无法附加文件夹“$1”：$2",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0405",
+      "keys": [
+        "error"
+      ],
+      "pattern": "^Error restarting ([^:\\r\\n]{1,60}):\\s*(.+)$",
+      "flags": "",
+      "replacement": "重启 $1 出错：$2",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0406",
+      "keys": [
+        "failed"
+      ],
+      "pattern": "^Failed to send interaction:\\s*(.+)$",
+      "flags": "",
+      "replacement": "发送交互失败：$1",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0407",
+      "keys": [
+        "failed"
+      ],
+      "pattern": "^Failed to load instances:\\s*(.+)$",
+      "flags": "",
+      "replacement": "加载实例失败：$1",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0408",
+      "keys": [
+        "project"
+      ],
+      "pattern": "^Project:\\s*(.+)$",
+      "flags": "",
+      "replacement": "项目：$1",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0409",
+      "keys": [
+        "please"
+      ],
+      "pattern": "^Please fill in all required fields:\\s*(.+)$",
+      "flags": "",
+      "replacement": "请填写所有必填字段：$1",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0410",
+      "keys": [
+        "__digit__"
+      ],
+      "pattern": "^(\\d+)\\s+agents?\\s+(?:is|are)\\s+working quietly in the background\\. Anything that needs your input will show up here\\.$",
+      "flags": "",
+      "replacement": "$1 个智能体正在后台静默运行。任何需要你确认的内容都会显示在这里。",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0411",
+      "keys": [
+        "looks"
+      ],
+      "pattern": "^Looks good on (.+?) — go ahead and proceed\\.$",
+      "flags": "",
+      "replacement": "关于“$1”的内容没有问题 — 请继续执行。",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0412",
+      "keys": [
+        "running"
+      ],
+      "pattern": "^Running [“\"](.+?)[”\"] now$",
+      "flags": "",
+      "replacement": "正在立即运行“$1”",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0413",
+      "keys": [
+        "__digit__"
+      ],
+      "pattern": "^(\\d+)\\s+of\\s+(\\d+)\\s+steps done$",
+      "flags": "",
+      "replacement": "已完成 $1 / $2 步",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0414",
+      "keys": [
+        "restore"
+      ],
+      "pattern": "^Restore (\\d+) cleared$",
+      "flags": "",
+      "replacement": "恢复已清除的 $1 项",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0415",
+      "keys": [
+        "reply"
+      ],
+      "pattern": "^Reply in thread to (.+)$",
+      "flags": "",
+      "replacement": "在线程中回复 $1",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0416",
+      "keys": null,
+      "pattern": "^(.+?) \\((\\d+)\\), click to remove your reaction$",
+      "flags": "",
+      "replacement": "$1 ($2)，点击移除你的回应",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0417",
+      "keys": [
+        "remove"
+      ],
+      "pattern": "^Remove (.+?) reaction$",
+      "flags": "",
+      "replacement": "移除 $1 回应",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0418",
+      "keys": [
+        "thread"
+      ],
+      "pattern": "^Thread:\\s*(.+)$",
+      "flags": "",
+      "replacement": "线程：$1",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0419",
+      "keys": [
+        "__digit__"
+      ],
+      "pattern": "^(\\d+) (?:replies|reply)$",
+      "flags": "",
+      "replacement": "$1 条回复",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0420",
+      "keys": [
+        "resume"
+      ],
+      "pattern": "^Resume the conversation to start its workspace again, then start the server on port (\\d+) and retry\\.$",
+      "flags": "",
+      "replacement": "请恢复对话以重新启动其工作区，然后在端口 $1 上启动服务器后重试。",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0421",
+      "keys": [
+        "no"
+      ],
+      "pattern": "^No server is listening on port (\\d+) inside the remote workspace\\. Start it, or ask the agent to, then retry\\.$",
+      "flags": "",
+      "replacement": "远程工作区内的端口 $1 上没有正在监听的服务。请启动服务（或让智能体启动）后重试。",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0422",
+      "keys": [
+        "work"
+      ],
+      "pattern": "^Work locally on (.+)$",
+      "flags": "",
+      "replacement": "在本地处理 $1",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0423",
+      "keys": [
+        "checked"
+      ],
+      "pattern": "^Checked out in (.+)$",
+      "flags": "",
+      "replacement": "已检出至 $1",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0424",
+      "keys": [
+        "automatically"
+      ],
+      "pattern": "^Automatically create a new (.+?) workspace when the conversation starts$",
+      "flags": "",
+      "replacement": "对话开始时自动创建新的 $1 工作区",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0425",
+      "keys": [
+        "secret"
+      ],
+      "pattern": "^Secret for a new ([^.!?\\r\\n]{1,60}) account$",
+      "flags": "",
+      "replacement": "新 $1 账户的密钥",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0426",
+      "keys": [
+        "new"
+      ],
+      "pattern": "^New secret for ([^\\r\\n]{1,100})$",
+      "flags": "",
+      "replacement": "新建密钥：$1",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0427",
+      "keys": [
+        "sign"
+      ],
+      "pattern": "^Sign in to ([^.!?\\r\\n]{1,40}) remotely$",
+      "flags": "",
+      "replacement": "远程登录到 $1",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0428",
+      "keys": [
+        "scroll"
+      ],
+      "pattern": "^Scroll to Bottom \\((\\d+) unread\\)$",
+      "flags": "",
+      "replacement": "滚动到底部（$1 条未读）",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0429",
+      "keys": [
+        "still"
+      ],
+      "pattern": "^Still thinking, (\\d+) seconds?$",
+      "flags": "",
+      "replacement": "仍在思考中，已用时 $1 秒",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0430",
+      "keys": [
+        "unfold"
+      ],
+      "pattern": "^Unfold lines (\\d+)-(\\d+)$",
+      "flags": "",
+      "replacement": "展开第 $1-$2 行",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0431",
+      "keys": [
+        "edit"
+      ],
+      "pattern": "^Edit comment:\\s*(.+)$",
+      "flags": "",
+      "replacement": "编辑评论：$1",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0432",
+      "keys": [
+        "retry"
+      ],
+      "pattern": "^Retry uploading (.+)$",
+      "flags": "",
+      "replacement": "重试上传 $1",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0433",
+      "keys": [
+        "upload"
+      ],
+      "pattern": "^Upload failed for (.+)$",
+      "flags": "",
+      "replacement": "$1 上传失败",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0434",
+      "keys": [
+        "open"
+      ],
+      "pattern": "^Open conversation ([^.!?\\r\\n]{1,60})$",
+      "flags": "",
+      "replacement": "打开对话 $1",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0435",
+      "keys": [
+        "open"
+      ],
+      "pattern": "^Open the ([^.!?\\r\\n]{1,60}) plugin$",
+      "flags": "",
+      "replacement": "打开 $1 插件",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0436",
+      "keys": [
+        "error"
+      ],
+      "pattern": "^Error while running:\\s*(.+)$",
+      "flags": "",
+      "replacement": "运行出错：$1",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0437",
+      "keys": [
+        "error"
+      ],
+      "pattern": "^Error while running ([^:\\r\\n]{1,60})$",
+      "flags": "",
+      "replacement": "运行 $1 时出错",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0438",
+      "keys": [
+        "__digit__"
+      ],
+      "pattern": "^(\\d+\\+?)\\s+match(?:es)?$",
+      "flags": "",
+      "replacement": "$1 个匹配项",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0439",
+      "keys": [
+        "__digit__"
+      ],
+      "pattern": "^(\\d+)\\s+needing your input$",
+      "flags": "",
+      "replacement": "$1 项需要你处理",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0440",
+      "keys": [
+        "__digit__"
+      ],
+      "pattern": "^(\\d+)\\s+tasks?\\s+running$",
+      "flags": "",
+      "replacement": "$1 个任务正在运行",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0441",
+      "keys": [
+        "cannot"
+      ],
+      "pattern": "^Cannot add folder:\\s*\"([^\"]+)\" is not a valid folder location\\.$",
+      "flags": "",
+      "replacement": "无法添加文件夹：“$1”不是有效的文件夹路径。",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0442",
+      "keys": [
+        "failed"
+      ],
+      "pattern": "^Failed to resolve folder:\\s*(.+)$",
+      "flags": "",
+      "replacement": "解析文件夹失败：$1",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0443",
+      "keys": [
+        "a"
+      ],
+      "pattern": "^A file already exists at (.+)\\.$",
+      "flags": "",
+      "replacement": "路径 $1 处已存在同名文件。",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0444",
+      "keys": [
+        "can"
+      ],
+      "pattern": "^Can[’']t create this path — [“\"](.+?)[”\"] is a file, not a folder\\.$",
+      "flags": "",
+      "replacement": "无法创建此路径——“$1”是一个文件，而非文件夹。",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0445",
+      "keys": [
+        "couldn"
+      ],
+      "pattern": "^Couldn[’']t disconnect ([^:\\r\\n]{1,80}):\\s*(.+)$",
+      "flags": "",
+      "replacement": "无法断开 $1 的连接：$2",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0446",
+      "keys": [
+        "created"
+      ],
+      "pattern": "^Created automation \"([^\"]+)\"\\.$",
+      "flags": "",
+      "replacement": "已创建自动化任务“$1”。",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0447",
+      "keys": [
+        "failed"
+      ],
+      "pattern": "^Failed to load page (\\d+):\\s*(.+)$",
+      "flags": "",
+      "replacement": "加载第 $1 页失败：$2",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0448",
+      "keys": [
+        "couldn"
+      ],
+      "pattern": "^Couldn['’]t load ([^\\r\\n]{1,60}) link title$",
+      "flags": "",
+      "replacement": "无法加载 $1 链接标题",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0449",
+      "keys": [
+        "you"
+      ],
+      "pattern": "^You don['’]t have access to this ([^\\r\\n]{1,60}) link, so its title couldn['’]t be added\\.$",
+      "flags": "",
+      "replacement": "你没有此 $1 链接的访问权限，因此无法添加其标题。",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0450",
+      "keys": [
+        "timed"
+      ],
+      "pattern": "^Timed out fetching the ([^\\r\\n]{1,60}) link['’]s title\\.$",
+      "flags": "",
+      "replacement": "获取 $1 链接标题超时。",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0451",
+      "keys": [
+        "couldn"
+      ],
+      "pattern": "^Couldn['’]t fetch the ([^\\r\\n]{1,60}) link['’]s title\\.$",
+      "flags": "",
+      "replacement": "无法获取 $1 链接标题。",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0452",
+      "keys": [
+        "__digit__"
+      ],
+      "pattern": "^(\\d+) people$",
+      "flags": "",
+      "replacement": "$1 人",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0453",
+      "keys": [
+        "__digit__"
+      ],
+      "pattern": "^(\\d+) others?$",
+      "flags": "",
+      "replacement": "其他 $1 人",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0454",
+      "keys": [
+        "and"
+      ],
+      "pattern": "^and (\\d+) others?$",
+      "flags": "",
+      "replacement": "以及其他 $1 人",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0455",
+      "keys": [
+        "retry"
+      ],
+      "pattern": "^Retry loading sign-in for ([^\\r\\n]{1,80})$",
+      "flags": "",
+      "replacement": "重试加载 $1 的登录页面",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0456",
+      "keys": [
+        "edit"
+      ],
+      "pattern": "^Edit ([^\\r\\n]{1,80}) in chat$",
+      "flags": "",
+      "replacement": "在对话中编辑 $1",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0457",
+      "keys": [
+        "__other__"
+      ],
+      "pattern": "^([^\\r\\n]{1,80}) is no longer available\\. Runs use ([^\\r\\n]{1,80}) instead\\.?$",
+      "flags": "",
+      "replacement": "$1 已不可用，运行将改用 $2。",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0458",
+      "keys": [
+        "__other__"
+      ],
+      "pattern": "^([^\\r\\n]{1,80}) is no longer available\\. Runs will fail until you pick another model\\.?$",
+      "flags": "",
+      "replacement": "$1 已不可用，在您选择其他模型之前运行将会失败。",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0459",
+      "keys": [
+        "you"
+      ],
+      "pattern": "^You have (\\d+) conversations in progress\\. Updating will interrupt them, and they will automatically resume once the update completes\\.?$",
+      "flags": "",
+      "replacement": "您当前有 $1 个对话正在进行中。更新将会暂时中断这些对话，并在更新完成后自动恢复。",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0460",
+      "keys": [
+        "you"
+      ],
+      "pattern": "^You have (\\d+) conversations in progress\\. Updating will cancel them and you['’]ll need to manually restart them\\.?$",
+      "flags": "",
+      "replacement": "您当前有 $1 个对话正在进行中。更新将会取消这些对话，您需要手动重新启动。",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0461",
+      "keys": [
+        "the"
+      ],
+      "pattern": "^The ([^\\r\\n]{1,80}) MCP server requires configuration parameters before it can be started\\.?$",
+      "flags": "",
+      "replacement": "MCP 服务器 $1 需要先配置参数才能启动。",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0462",
+      "keys": [
+        "mcp"
+      ],
+      "pattern": "^MCP server ([^\\r\\n]{1,80}) requires authentication$",
+      "flags": "",
+      "replacement": "MCP 服务器 $1 需要身份验证",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0463",
+      "keys": [
+        "__digit__"
+      ],
+      "pattern": "^(\\d+) MCP servers? failed to start$",
+      "flags": "",
+      "replacement": "$1 个 MCP 服务器启动失败",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0464",
+      "keys": [
+        "couldn"
+      ],
+      "pattern": "^Couldn['’]t load plugin configuration:\\s*(.+)$",
+      "flags": "",
+      "replacement": "无法加载插件配置：$1",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0465",
+      "keys": [
+        "__digit__"
+      ],
+      "pattern": "^(\\d+) customizations failed to load$",
+      "flags": "",
+      "replacement": "$1 项自定义配置加载失败",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0466",
+      "keys": [
+        "exceeded"
+      ],
+      "pattern": "^Exceeded the rules token budget\\. Full rule content \\(([\\d,]+) tokens\\) was replaced with a lightweight file-path pointer in context\\.?$",
+      "flags": "",
+      "replacement": "已超出规则 Token 预算。完整规则内容（$1 tokens）在上下文中已替换为轻量级文件路径指针。",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0467",
+      "keys": [
+        "all"
+      ],
+      "pattern": "^All tools in this MCP server \\(([\\d,]+) tokens\\) exceeded the customization budget and were excluded from context\\.?$",
+      "flags": "",
+      "replacement": "此 MCP 服务器中的全部工具（$1 tokens）均超出自定义预算，已从上下文中排除。",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0468",
+      "keys": [
+        "__digit__"
+      ],
+      "pattern": "^(\\d+) tools? excluded$",
+      "flags": "",
+      "replacement": "已排除 $1 个工具",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0469",
+      "keys": [
+        "branch"
+      ],
+      "pattern": "^Branch ([^\\r\\n]{1,120}) no longer exists$",
+      "flags": "",
+      "replacement": "分支 $1 已不存在",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0470",
+      "keys": [
+        "couldn"
+      ],
+      "pattern": "^Couldn['’]t switch to ([^\\r\\n:]{1,120}):\\s*(.+)$",
+      "flags": "",
+      "replacement": "无法切换到 $1：$2",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0471",
+      "keys": [
+        "couldn"
+      ],
+      "pattern": "^Couldn['’]t save base branch:\\s*(.+)$",
+      "flags": "",
+      "replacement": "无法保存基准分支：$1",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0472",
+      "keys": [
+        "committed"
+      ],
+      "pattern": "^Committed to ([^\\r\\n]{1,120})\\.$",
+      "flags": "",
+      "replacement": "已提交到 $1。",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0473",
+      "keys": [
+        "amended"
+      ],
+      "pattern": "^Amended commit on ([^\\r\\n]{1,120})\\.$",
+      "flags": "",
+      "replacement": "已修正 $1 上的提交。",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0474",
+      "keys": [
+        "__digit__"
+      ],
+      "pattern": "^(\\d+) browser steps?$",
+      "flags": "i",
+      "replacement": "$1 个浏览器步骤",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0475",
+      "keys": [
+        "downloads"
+      ],
+      "pattern": "^Downloads,\\s*(\\d+)% complete$",
+      "flags": "",
+      "replacement": "下载，已完成 $1%",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0476",
+      "keys": [
+        "low"
+      ],
+      "pattern": "^Low contrast ratio \\(([\\d.]+:1)\\)\\. Text may be hard to read\\.?$",
+      "flags": "",
+      "replacement": "对比度偏低（$1），文字可能较难辨认。",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0477",
+      "keys": [
+        "there"
+      ],
+      "pattern": "^There are currently no Build with ([^\\r\\n]{1,60}) plugins available\\.?$",
+      "flags": "",
+      "replacement": "当前暂无可用的使用 $1 构建插件。",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0478",
+      "keys": [
+        "use"
+      ],
+      "pattern": "^Use banked reset \\((\\d+) left\\)$",
+      "flags": "i",
+      "replacement": "使用备用重置（剩余 $1 次）",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0479",
+      "keys": [
+        "__other__"
+      ],
+      "pattern": "^·\\s*Expires ([^\\r\\n(]{1,40}) \\((\\d+)d left\\)$",
+      "flags": "",
+      "replacement": "· $1 过期（剩余 $2 天）",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0480",
+      "keys": [
+        "__other__"
+      ],
+      "pattern": "^,\\s*expires ([^\\r\\n]{1,40})$",
+      "flags": "",
+      "replacement": "，$1 过期",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0481",
+      "keys": [
+        "import"
+      ],
+      "pattern": "^Import cookies from Chrome \\(([^\\r\\n)]{1,120})\\)$",
+      "flags": "",
+      "replacement": "从 Chrome 导入 Cookie（$1）",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0482",
+      "keys": [
+        "imported"
+      ],
+      "pattern": "^Imported (\\d+) cookies? from (Chrome(?: [^\\r\\n]{1,80})?) and reloaded ([^\\r\\n]{1,120})\\.$",
+      "flags": "",
+      "replacement": "已从 $2 导入 $1 个 Cookie 并重新加载 $3。",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0483",
+      "keys": [
+        "imported"
+      ],
+      "pattern": "^Imported (\\d+) cookies? for (\\d+) sites?; couldn['’]t import ([^\\r\\n]{1,200})\\.$",
+      "flags": "",
+      "replacement": "已为 $2 个站点导入 $1 个 Cookie；无法导入 $3。",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0484",
+      "keys": [
+        "no"
+      ],
+      "pattern": "^No cookies found for ([^\\r\\n]{1,200}) in Chrome\\.$",
+      "flags": "",
+      "replacement": "在 Chrome 中未找到 $1 的 Cookie。",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0485",
+      "keys": [
+        "no"
+      ],
+      "pattern": "^No sites match [“\"]([^\\r\\n”\"]{1,120})[”\"]\\.?$",
+      "flags": "",
+      "replacement": "没有匹配“$1”的站点。",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0486",
+      "keys": [
+        "saved"
+      ],
+      "pattern": "^Saved Gemini API key ending in ([^\\r\\n]{2,20})$",
+      "flags": "",
+      "replacement": "已保存尾号为 $1 的 Gemini API 密钥",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0487",
+      "keys": [
+        "always"
+      ],
+      "pattern": "^Always isn['’]t offered for ([^\\r\\n:]{1,80}): it can reach your messages, files,? or the web\\.?$",
+      "flags": "",
+      "replacement": "不支持设置“始终允许”：$1——它可访问您的消息、文件或网络。",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0488",
+      "keys": [
+        "stopped"
+      ],
+      "pattern": "^Stopped (\\d+) agents?\\s*·\\s*Always-allowed apps unchanged$",
+      "flags": "",
+      "replacement": "已停止 $1 个智能体 · 始终允许的应用设置不变",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0489",
+      "keys": [
+        "__digit__"
+      ],
+      "pattern": "^(\\d+) agents are busy$",
+      "flags": "",
+      "replacement": "$1 个智能体正忙",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0490",
+      "keys": [
+        "context"
+      ],
+      "pattern": "^Context window about (\\d+)% full, compacted since the last response$",
+      "flags": "",
+      "replacement": "上下文窗口已使用约 $1%（自上次回复后已压缩）",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0491",
+      "keys": [
+        "context"
+      ],
+      "pattern": "^Context window (\\d+)% full$",
+      "flags": "",
+      "replacement": "上下文窗口已使用 $1%",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0492",
+      "keys": [
+        "__digit__"
+      ],
+      "pattern": "^(\\d+)% of the context window used$",
+      "flags": "",
+      "replacement": "已使用 $1% 上下文窗口",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0493",
+      "keys": [
+        "upload"
+      ],
+      "pattern": "^Upload all local \\((\\d+)\\)$",
+      "flags": "",
+      "replacement": "上传全部本地项（$1）",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0494",
+      "keys": [
+        "__digit__"
+      ],
+      "pattern": "^(\\d+) skills uploaded to Remote$",
+      "flags": "",
+      "replacement": "已将 $1 项技能上传至远程",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0495",
+      "keys": [
+        "file"
+      ],
+      "pattern": "^File \"([^\\r\\n\"]{1,160})\" exceeds the 256 KiB per-file limit\\.?$",
+      "flags": "",
+      "replacement": "文件“$1”超过单文件 256 KiB 上限。",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0496",
+      "keys": [
+        "file"
+      ],
+      "pattern": "^File path \"([^\\r\\n\"]{1,200})\" is too long for tar archive\\.?$",
+      "flags": "",
+      "replacement": "文件路径“$1”过长，无法写入 tar 归档。",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0497",
+      "keys": [
+        "invalid"
+      ],
+      "pattern": "^Invalid skill folder name \"([^\\r\\n\"]{1,160})\"\\.?$",
+      "flags": "",
+      "replacement": "无效的技能文件夹名称“$1”。",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0498",
+      "keys": [
+        "invalid"
+      ],
+      "pattern": "^Invalid file path \"([^\\r\\n\"]{1,160})\" in \"([^\\r\\n\"]{1,160})\"\\.?$",
+      "flags": "",
+      "replacement": "“$2”中存在无效文件路径“$1”。",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0499",
+      "keys": [
+        "show"
+      ],
+      "pattern": "^Show (\\d+) more \\((\\d+) remaining\\)$",
+      "flags": "",
+      "replacement": "显示其余 $1 项（剩余 $2 项）",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0500",
+      "keys": [
+        "last"
+      ],
+      "pattern": "^Last used ([^\\r\\n]{1,60})$",
+      "flags": "",
+      "replacement": "上次使用：$1",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0501",
+      "keys": [
+        "__other__"
+      ],
+      "pattern": "^([<>~]?\\d[\\d.,]*[KkMm]?)\\s+users$",
+      "flags": "",
+      "replacement": "$1 名用户",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0502",
+      "keys": [
+        "answered"
+      ],
+      "pattern": "^Answered:\\s*[“\"]([^\\r\\n]{1,120})[”\"]$",
+      "flags": "",
+      "replacement": "已回答：“$1”",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0503",
+      "keys": [
+        "live"
+      ],
+      "pattern": "^Live browser view unavailable:\\s*(.+)$",
+      "flags": "",
+      "replacement": "实时浏览器视图不可用：$1",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0504",
+      "keys": [
+        "live"
+      ],
+      "pattern": "^Live browser (prepare|ui_state) failed with HTTP (\\d+)$",
+      "flags": "",
+      "replacement": "实时浏览器 $1 请求失败（HTTP $2）",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0505",
+      "keys": [
+        "could"
+      ],
+      "pattern": "^Could not load the app view:\\s*([^\\r\\n]{1,240})$",
+      "flags": "",
+      "replacement": "无法加载应用视图：$1",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0506",
+      "keys": [
+        "__digit__"
+      ],
+      "pattern": "^(\\d+) results?$",
+      "flags": "i",
+      "replacement": "$1 条结果",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0507",
+      "keys": [
+        "switch"
+      ],
+      "pattern": "^Switch environment \\(([^\\r\\n)]{1,80})\\)$",
+      "flags": "",
+      "replacement": "切换环境（$1）",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0508",
+      "keys": [
+        "failed"
+      ],
+      "pattern": "^Failed:\\s*([^\\r\\n]{1,200})$",
+      "flags": "",
+      "replacement": "失败：$1",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0509",
+      "keys": [
+        "waiting"
+      ],
+      "pattern": "^Waiting for your input:\\s*([^\\r\\n]{1,200})$",
+      "flags": "",
+      "replacement": "等待您的输入：$1",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0510",
+      "keys": [
+        "automation"
+      ],
+      "pattern": "^Automation backlog \\((\\d+)\\)$",
+      "flags": "",
+      "replacement": "自动化待办队列（$1）",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0511",
+      "keys": [
+        "an"
+      ],
+      "pattern": "^An automation with the ID [“\"]([^\\r\\n”\"]{1,100})[”\"] already exists$",
+      "flags": "",
+      "replacement": "ID 为“$1”的自动化已存在",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0512",
+      "keys": [
+        "keep"
+      ],
+      "pattern": "^Keep:\\s*([^\\r\\n]{1,120})$",
+      "flags": "",
+      "replacement": "保留：$1",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0513",
+      "keys": [
+        "handler"
+      ],
+      "pattern": "^Handler #(\\d+)$",
+      "flags": "",
+      "replacement": "处理程序 #$1",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0514",
+      "keys": [
+        "are"
+      ],
+      "pattern": "^Are you sure you want to delete the hook [“\"]([^\\r\\n”\"]{1,100})[”\"]\\?$",
+      "flags": "",
+      "replacement": "确定要删除钩子“$1”吗？",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0515",
+      "keys": [
+        "account"
+      ],
+      "pattern": "^Account this MCP server uses:\\s*([^\\r\\n]{1,120})$",
+      "flags": "",
+      "replacement": "此 MCP 服务器使用的账户：$1",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0516",
+      "keys": [
+        "make"
+      ],
+      "pattern": "^Make default:\\s*([^\\r\\n]{1,120})$",
+      "flags": "",
+      "replacement": "设为默认：$1",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0517",
+      "keys": [
+        "make"
+      ],
+      "pattern": "^Make ([^\\r\\n]{1,100}) the default ([^\\r\\n]{1,60}) account$",
+      "flags": "",
+      "replacement": "将 $1 设为默认 $2 账户",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0518",
+      "keys": [
+        "couldn"
+      ],
+      "pattern": "^Couldn['’]t make ([^\\r\\n]{1,100}) the default:\\s*([^\\r\\n]{1,200})$",
+      "flags": "",
+      "replacement": "无法将 $1 设为默认：$2",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0519",
+      "keys": [
+        "couldn"
+      ],
+      "pattern": "^Couldn['’]t switch accounts:\\s*([^\\r\\n]{1,200})$",
+      "flags": "",
+      "replacement": "无法切换账户：$1",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0520",
+      "keys": [
+        "install"
+      ],
+      "pattern": "^Install folder [“\"]([^\\r\\n”\"]{1,120})[”\"] is already in use$",
+      "flags": "",
+      "replacement": "安装文件夹“$1”已被占用",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0521",
+      "keys": [
+        "no"
+      ],
+      "pattern": "^No installation command found for MCP server [“\"]([^\\r\\n”\"]{1,100})[”\"]\\.?$",
+      "flags": "",
+      "replacement": "未找到 MCP 服务器“$1”的安装命令。",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0522",
+      "keys": [
+        "mcp"
+      ],
+      "pattern": "^MCP server [“\"]([^\\r\\n”\"]{1,100})[”\"] does not have any installation commands\\.?$",
+      "flags": "",
+      "replacement": "MCP 服务器“$1”没有任何安装命令。",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0523",
+      "keys": [
+        "mcp"
+      ],
+      "pattern": "^MCP server [“\"]([^\\r\\n”\"]{1,100})[”\"] not found in the store\\.?$",
+      "flags": "",
+      "replacement": "在商店中未找到 MCP 服务器“$1”。",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0524",
+      "keys": [
+        "server"
+      ],
+      "pattern": "^Server [“\"]([^\\r\\n”\"]{1,100})[”\"] not found in config$",
+      "flags": "",
+      "replacement": "在配置中未找到服务器“$1”",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0525",
+      "keys": [
+        "search"
+      ],
+      "pattern": "^Search for [“\"]([^\\r\\n”\"]{1,120})[”\"] in the Marketplace$",
+      "flags": "",
+      "replacement": "在扩展市场中搜索“$1”",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0526",
+      "keys": [
+        "show"
+      ],
+      "pattern": "^Show in Sidebar \\((\\d+)/(\\d+)\\)$",
+      "flags": "",
+      "replacement": "在侧边栏中显示（$1/$2）",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0527",
+      "keys": [
+        "hide"
+      ],
+      "pattern": "^Hide non-admin \\((\\d+)\\)$",
+      "flags": "",
+      "replacement": "隐藏非管理员（$1）",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0528",
+      "keys": [
+        "session"
+      ],
+      "pattern": "^Session model:\\s*([^\\r\\n]{1,80})$",
+      "flags": "",
+      "replacement": "会话模型：$1",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0529",
+      "keys": [
+        "could"
+      ],
+      "pattern": "^Could not load models:\\s*([^\\r\\n]{1,200})$",
+      "flags": "",
+      "replacement": "无法加载模型：$1",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0530",
+      "keys": [
+        "__digit__"
+      ],
+      "pattern": "^(\\d+) earlier updates?$",
+      "flags": "",
+      "replacement": "$1 条更早更新",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0531",
+      "keys": [
+        "collapse"
+      ],
+      "pattern": "^Collapse (\\d+) status updates?$",
+      "flags": "",
+      "replacement": "收起 $1 条状态更新",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0532",
+      "keys": [
+        "__digit__"
+      ],
+      "pattern": "^(\\d+) linked items?$",
+      "flags": "",
+      "replacement": "$1 个关联项",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0533",
+      "keys": [
+        "participants"
+      ],
+      "pattern": "^Participants:\\s*([^\\r\\n]{1,200})$",
+      "flags": "",
+      "replacement": "参与者：$1",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0534",
+      "keys": [
+        "reading"
+      ],
+      "pattern": "^Reading recent messages in (\\d+) candidate threads?\\.\\.\\.$",
+      "flags": "",
+      "replacement": "正在读取 $1 个候选话题的近期消息...",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0535",
+      "keys": [
+        "ranking"
+      ],
+      "pattern": "^Ranking (\\d+) candidate threads?\\.\\.\\.$",
+      "flags": "",
+      "replacement": "正在排序 $1 个候选话题...",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0536",
+      "keys": [
+        "route"
+      ],
+      "pattern": "^Route here:\\s*([^\\r\\n]{1,140})$",
+      "flags": "",
+      "replacement": "路由至此：$1",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0537",
+      "keys": [
+        "start"
+      ],
+      "pattern": "^Start a thread, or ask @([^\\r\\n]{1,80})…$",
+      "flags": "",
+      "replacement": "发起话题，或向 @$1 提问…",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0538",
+      "keys": [
+        "__digit__"
+      ],
+      "pattern": "^(\\d+) computer steps?$",
+      "flags": "",
+      "replacement": "$1 个桌面操作步骤",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0539",
+      "keys": [
+        "showing"
+      ],
+      "pattern": "^Showing latest (\\d+) computer steps?$",
+      "flags": "",
+      "replacement": "显示最近 $1 个桌面操作步骤",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0540",
+      "keys": [
+        "confirmation"
+      ],
+      "pattern": "^Confirmation required:\\s*([^\\r\\n]{1,200})$",
+      "flags": "",
+      "replacement": "需要确认：$1",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0541",
+      "keys": [
+        "agent"
+      ],
+      "pattern": "^Agent note:\\s*([^\\r\\n]{1,200})$",
+      "flags": "",
+      "replacement": "智能体备注：$1",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0542",
+      "keys": [
+        "snoozed"
+      ],
+      "pattern": "^Snoozed [“\"]([^\\r\\n”\"]{1,160})[”\"]$",
+      "flags": "",
+      "replacement": "已为“$1”设置稍后提醒",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0543",
+      "keys": [
+        "until"
+      ],
+      "pattern": "^Until Tomorrow,\\s*([^\\r\\n.]{1,40})\\.?$",
+      "flags": "",
+      "replacement": "直至明天 $1。",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0544",
+      "keys": [
+        "until"
+      ],
+      "pattern": "^Until ([^\\r\\n.]{1,60})\\.?$",
+      "flags": "",
+      "replacement": "直至 $1。",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0545",
+      "keys": [
+        "voice"
+      ],
+      "pattern": "^Voice Speed,\\s*(\\d+(?:\\.\\d+)?)x$",
+      "flags": "",
+      "replacement": "语速，$1 倍",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0546",
+      "keys": [
+        "invalid"
+      ],
+      "pattern": "^Invalid notebook JSON:\\s*([^\\r\\n]{1,200})$",
+      "flags": "",
+      "replacement": "无效的 Notebook JSON：$1",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0547",
+      "keys": [
+        "chunk"
+      ],
+      "pattern": "^Chunk (\\d+(?:\\s*/\\s*\\d+)?)$",
+      "flags": "",
+      "replacement": "分块 $1",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0548",
+      "keys": [
+        "checkpoint"
+      ],
+      "pattern": "^Checkpoint #(\\d+)$",
+      "flags": "",
+      "replacement": "检查点 #$1",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0549",
+      "keys": [
+        "checkpoint"
+      ],
+      "pattern": "^Checkpoint \\(Steps ([^\\r\\n)]{1,40})\\)$",
+      "flags": "",
+      "replacement": "检查点（步骤 $1）",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0550",
+      "keys": [
+        "using"
+      ],
+      "pattern": "^Using browser \\((\\d+)\\)$",
+      "flags": "",
+      "replacement": "正在使用浏览器（$1）",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0551",
+      "keys": [
+        "cancel"
+      ],
+      "pattern": "^Cancel Questionnaire and Stop the Agent \\(([^\\r\\n)]{1,40})\\)$",
+      "flags": "",
+      "replacement": "取消问卷并停止智能体（$1）",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0552",
+      "keys": [
+        "from"
+      ],
+      "pattern": "^From workflow:\\s*([^\\r\\n]{1,120})$",
+      "flags": "",
+      "replacement": "来自工作流：$1",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0553",
+      "keys": [
+        "from"
+      ],
+      "pattern": "^From workflow \\(([^\\r\\n)]{1,120})\\)$",
+      "flags": "",
+      "replacement": "来自工作流（$1）",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0554",
+      "keys": [
+        "the"
+      ],
+      "pattern": "^The certificate was rejected \\(([^\\r\\n)]{1,120})\\)$",
+      "flags": "",
+      "replacement": "证书已被拒绝（$1）",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0555",
+      "keys": [
+        "search"
+      ],
+      "pattern": "^Search Google for [“\"]([^\\r\\n”\"]{1,180})[”\"]$",
+      "flags": "",
+      "replacement": "在 Google 中搜索“$1”",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0556",
+      "keys": [
+        "always"
+      ],
+      "pattern": "^Always open ([^\\r\\n]{1,40}) links without asking$",
+      "flags": "",
+      "replacement": "始终直接打开 $1 链接，不再询问",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0557",
+      "keys": [
+        "failed"
+      ],
+      "pattern": "^Failed to select workspace:\\s*([^\\r\\n]{1,200})$",
+      "flags": "",
+      "replacement": "选择工作区失败：$1",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0558",
+      "keys": [
+        "a"
+      ],
+      "pattern": "^A file already exists at ([^\\r\\n]{1,200})$",
+      "flags": "",
+      "replacement": "该路径已存在文件：$1",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0559",
+      "keys": [
+        "the"
+      ],
+      "pattern": "^The folder [“\"]([^\\r\\n”\"]{1,160})[”\"] does not exist\\. Would you like to create it\\?$",
+      "flags": "",
+      "replacement": "文件夹“$1”不存在，是否创建？",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0560",
+      "keys": null,
+      "pattern": "^[“\"]([^\\r\\n”\"]{1,160})[”\"] isn['’]t a valid folder name\\.?$",
+      "flags": "",
+      "replacement": "“$1”不是有效的文件夹名称。",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0561",
+      "keys": [
+        "attachment"
+      ],
+      "pattern": "^Attachment error:\\s*([^\\r\\n]{1,200})$",
+      "flags": "",
+      "replacement": "附件错误：$1",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0562",
+      "keys": [
+        "could"
+      ],
+      "pattern": "^Could not attach folder [“\"]([^\\r\\n”\"]{1,160})[”\"]$",
+      "flags": "",
+      "replacement": "无法附加文件夹“$1”",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0563",
+      "keys": [
+        "recording"
+      ],
+      "pattern": "^Recording shortcut for ([^\\r\\n]{1,120})$",
+      "flags": "",
+      "replacement": "正在为「$1」录制快捷键",
+      "translateGroups": [
+        1
+      ]
+    },
+    {
+      "id": "r_0564",
+      "keys": [
+        "loading"
+      ],
+      "pattern": "^Loading page (\\d+)\\.\\.\\.$",
+      "flags": "",
+      "replacement": "正在加载第 $1 页...",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0565",
+      "keys": [
+        "mode"
+      ],
+      "pattern": "^Mode:\\s*([^\\r\\n]{1,80})$",
+      "flags": "",
+      "replacement": "模式：$1",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0566",
+      "keys": [
+        "choose"
+      ],
+      "pattern": "^Choose model for ([^\\r\\n]{1,80})$",
+      "flags": "",
+      "replacement": "为 $1 选择模型",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0567",
+      "keys": [
+        "models"
+      ],
+      "pattern": "^Models for ([^\\r\\n]{1,80})$",
+      "flags": "",
+      "replacement": "$1 的可用模型",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0568",
+      "keys": [
+        "back"
+      ],
+      "pattern": "^Back to modes, choose model for ([^\\r\\n]{1,80})$",
+      "flags": "",
+      "replacement": "返回模式列表，为 $1 选择模型",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0569",
+      "keys": [
+        "back"
+      ],
+      "pattern": "^Back to reference (\\d+)$",
+      "flags": "",
+      "replacement": "返回引用 $1",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0570",
+      "keys": [
+        "thinking"
+      ],
+      "pattern": "^Thinking effort for ([^\\r\\n]{1,120})$",
+      "flags": "",
+      "replacement": "$1 的思考深度",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0571",
+      "keys": [
+        "__digit__"
+      ],
+      "pattern": "^(\\d+) left$",
+      "flags": "",
+      "replacement": "剩余 $1 次",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0572",
+      "keys": [
+        "__digit__"
+      ],
+      "pattern": "^(\\d+) invites?$",
+      "flags": "",
+      "replacement": "$1 条邀请",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0573",
+      "keys": [
+        "__digit__"
+      ],
+      "pattern": "^(\\d+) invites?, review project invitations$",
+      "flags": "",
+      "replacement": "$1 条邀请，查看项目邀请",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0574",
+      "keys": [
+        "__digit__"
+      ],
+      "pattern": "^(\\d+) project invitations?$",
+      "flags": "",
+      "replacement": "$1 条项目邀请",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0575",
+      "keys": [
+        "opening"
+      ],
+      "pattern": "^Opening ((?:https?://)?[A-Za-z0-9.-]+\\.[A-Za-z]{2,}(?:/[^\\s\\r\\n]{0,100})?|localhost(?::\\d+)?(?:/[^\\s\\r\\n]{0,100})?)$",
+      "flags": "",
+      "replacement": "正在打开 $1",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0576",
+      "keys": [
+        "pressing"
+      ],
+      "pattern": "^Pressing ([A-Za-z0-9_+\\- ]{1,24})$",
+      "flags": "",
+      "replacement": "正在按下 $1",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0577",
+      "keys": [
+        "joined"
+      ],
+      "pattern": "^Joined ([^\\r\\n.!?]{1,120})$",
+      "flags": "",
+      "replacement": "已加入 $1",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0578",
+      "keys": [
+        "declined"
+      ],
+      "pattern": "^Declined invite to ([^\\r\\n]{1,120})$",
+      "flags": "",
+      "replacement": "已拒绝加入 $1 的邀请",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0579",
+      "keys": [
+        "hold"
+      ],
+      "pattern": "^Hold ([A-Za-z0-9⌘⌥⌃⇧+ ]{1,24}) to upload$",
+      "flags": "",
+      "replacement": "按住 $1 以上传",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0580",
+      "keys": [
+        "question"
+      ],
+      "pattern": "^Question (\\d+) of (\\d+)$",
+      "flags": "",
+      "replacement": "第 $1 / $2 个问题",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0581",
+      "keys": [
+        "maximum"
+      ],
+      "pattern": "^Maximum (\\d+) attachments reached$",
+      "flags": "",
+      "replacement": "已达最大附件数量上限（$1 个）",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0582",
+      "keys": [
+        "recording"
+      ],
+      "pattern": "^Recording exceeds 15MB limit \\(([\\d.]+MB)\\)$",
+      "flags": "",
+      "replacement": "录音超过 15MB 限制（$1）",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0583",
+      "keys": [
+        "cancel"
+      ],
+      "pattern": "^Cancel sending message: ([^\\r\\n]{1,200})$",
+      "flags": "",
+      "replacement": "取消发送消息：$1",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0584",
+      "keys": [
+        "moved"
+      ],
+      "pattern": "^Moved queued message to position (\\d+) of (\\d+)$",
+      "flags": "",
+      "replacement": "已将排队消息移至第 $1 / $2 位",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0585",
+      "keys": [
+        "reorder"
+      ],
+      "pattern": "^Reorder: ([^\\r\\n]{1,200})$",
+      "flags": "",
+      "replacement": "调整顺序：$1",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0586",
+      "keys": [
+        "remove"
+      ],
+      "pattern": "^Remove context from ([^\\r\\n]{1,120})$",
+      "flags": "",
+      "replacement": "移除来自 $1 的上下文",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0587",
+      "keys": [
+        "rewind"
+      ],
+      "pattern": "^Rewind to before ([^\\r\\n]{1,160})$",
+      "flags": "",
+      "replacement": "回退至 $1 之前",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0588",
+      "keys": [
+        "topic"
+      ],
+      "pattern": "^Topic: ([^\\r\\n]{1,120})$",
+      "flags": "",
+      "replacement": "话题：$1",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0589",
+      "keys": [
+        "no"
+      ],
+      "pattern": "^No connectors match “([^\\r\\n]{1,160})”$",
+      "flags": "",
+      "replacement": "未找到与“$1”匹配的连接器",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0590",
+      "keys": [
+        "no"
+      ],
+      "pattern": "^No automations match [“\"]([^\\r\\n]{1,160})[”\"]\\.?$",
+      "flags": "",
+      "replacement": "未找到与“$1”匹配的自动化任务。",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0591",
+      "keys": [
+        "an"
+      ],
+      "pattern": "^An automation with (?:the )?ID [“\"]?([^\\r\\n“”\"]{1,120})[”\"]? already exists\\.$",
+      "flags": "",
+      "replacement": "ID 为“$1”的自动化任务已存在。",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0592",
+      "keys": [
+        "exceeded"
+      ],
+      "pattern": "^Exceeded the customization token budget \\(([\\d,]+) tokens\\) and was excluded from context\\.$",
+      "flags": "",
+      "replacement": "超出自定义配置 Token 预算（$1 Token），已从上下文中排除。",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0593",
+      "keys": [
+        "move"
+      ],
+      "pattern": "^Move this conversation to \"([^\\r\\n]{1,160})\"$",
+      "flags": "",
+      "replacement": "将此对话移动到“$1”",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0594",
+      "keys": [
+        "in"
+      ],
+      "pattern": "^In review · Code-Review ([^\\r\\n]{1,20})$",
+      "flags": "",
+      "replacement": "审核中 · Code-Review $1",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0595",
+      "keys": [
+        "approved"
+      ],
+      "pattern": "^Approved · Code-Review \\+(\\d+)$",
+      "flags": "",
+      "replacement": "已批准 · Code-Review +$1",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0596",
+      "keys": [
+        "source"
+      ],
+      "pattern": "^Source (\\d+)$",
+      "flags": "",
+      "replacement": "来源 $1",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0597",
+      "keys": [
+        "failed"
+      ],
+      "pattern": "^Failed to load trajectory: ([^\\r\\n]{1,200})$",
+      "flags": "",
+      "replacement": "加载执行轨迹失败：$1",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0598",
+      "keys": [
+        "deleted"
+      ],
+      "pattern": "^Deleted (\\d+) recordings? \\(([\\d.]+ MB)\\)$",
+      "flags": "",
+      "replacement": "已删除 $1 条录音（$2）",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0599",
+      "keys": [
+        "enlarged"
+      ],
+      "pattern": "^Enlarged media:\\s*([^\\r\\n]{1,160})$",
+      "flags": "",
+      "replacement": "放大查看的媒体：$1",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0600",
+      "keys": [
+        "sign"
+      ],
+      "pattern": "^Sign-in failed:\\s*([^\\r\\n]{1,200})$",
+      "flags": "",
+      "replacement": "登录失败：$1",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0601",
+      "keys": [
+        "compare"
+      ],
+      "pattern": "^Compare responses from (\\d+) models side-by-side to find the best result\\.$",
+      "flags": "",
+      "replacement": "并排比较 $1 个模型的回复以找到最佳结果。",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0602",
+      "keys": [
+        "failed"
+      ],
+      "pattern": "^Failed to open workspace:\\s*([^\\r\\n]{1,200})$",
+      "flags": "",
+      "replacement": "打开工作区失败：$1",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0603",
+      "keys": [
+        "failed"
+      ],
+      "pattern": "^Failed to create worktree:\\s*([^\\r\\n]{1,200})$",
+      "flags": "",
+      "replacement": "创建工作树失败：$1",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0604",
+      "keys": [
+        "failed"
+      ],
+      "pattern": "^Failed to send response:\\s*([^\\r\\n]{1,200})$",
+      "flags": "",
+      "replacement": "发送回复失败：$1",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0605",
+      "keys": [
+        "showing"
+      ],
+      "pattern": "^Showing first (\\d+) references$",
+      "flags": "",
+      "replacement": "显示前 $1 条引用",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0606",
+      "keys": [
+        "showing"
+      ],
+      "pattern": "^Showing all (\\d+) instances$",
+      "flags": "",
+      "replacement": "已显示全部 $1 个实例",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0607",
+      "keys": [
+        "showing"
+      ],
+      "pattern": "^Showing (\\d+) of (\\d+) instances$",
+      "flags": "",
+      "replacement": "已显示 $1 / $2 个实例",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0608",
+      "keys": [
+        "stop"
+      ],
+      "pattern": "^Stop (\\d+) selected$",
+      "flags": "",
+      "replacement": "停止已选的 $1 项",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0609",
+      "keys": [
+        "stop"
+      ],
+      "pattern": "^Stop (\\d+) items?\\?$",
+      "flags": "",
+      "replacement": "确定停止 $1 项吗？",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0610",
+      "keys": [
+        "stopping"
+      ],
+      "pattern": "^Stopping (\\d+) tasks?$",
+      "flags": "",
+      "replacement": "正在停止 $1 个任务",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0611",
+      "keys": [
+        "the"
+      ],
+      "pattern": "^The browser blocked the download of ([^\\r\\n]{1,200})$",
+      "flags": "",
+      "replacement": "浏览器已阻止下载 $1",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0612",
+      "keys": [
+        "the"
+      ],
+      "pattern": "^The folder \"([^\"\\r\\n]{1,160})\" exceeds the (\\d{1,3}(?:,\\d{3})+|\\d+) file upload limit\\.$",
+      "flags": "",
+      "replacement": "文件夹“$1”超出 $2 个文件的上传上限。",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0613",
+      "keys": [
+        "the"
+      ],
+      "pattern": "^The folder \"([^\"\\r\\n]{1,160})\" exceeds the ([^\\r\\n]{1,30}) upload limit\\.$",
+      "flags": "",
+      "replacement": "文件夹“$1”超出 $2 的上传上限。",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0614",
+      "keys": [
+        "the"
+      ],
+      "pattern": "^The folder \"([^\"\\r\\n]{1,160})\" is nested deeper than (\\d+) levels?\\.$",
+      "flags": "",
+      "replacement": "文件夹“$1”的嵌套层级超过 $2 层。",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0615",
+      "keys": [
+        "the"
+      ],
+      "pattern": "^The certificate was rejected \\(([^)\\r\\n]{1,120})\\)\\.$",
+      "flags": "",
+      "replacement": "此证书已被拒绝（$1）。",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0616",
+      "keys": [
+        "this"
+      ],
+      "pattern": "^This deletes (\\d+) call recordings? \\(([^)\\r\\n]{1,30})\\)$",
+      "flags": "",
+      "replacement": "此操作将删除 $1 条通话录音（$2）",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0617",
+      "keys": [
+        "this"
+      ],
+      "pattern": "^This file exceeds the ([^\\r\\n]{1,30}) upload limit\\.$",
+      "flags": "",
+      "replacement": "此文件超出 $1 的上传上限。",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0618",
+      "keys": [
+        "this"
+      ],
+      "pattern": "^this site normally uses encryption to protect your information\\. When the browser tried to connect to this site this time, the website sent back unusual and incorrect credentials\\. (.+)$",
+      "flags": "",
+      "replacement": "此网站通常会使用加密技术保护您的信息。浏览器此次尝试连接到此网站时，网站返回了异常的错误凭据。$1",
+      "translateGroups": [
+        1
+      ]
+    },
+    {
+      "id": "r_0619",
+      "keys": [
+        "unnamed"
+      ],
+      "pattern": "^Unnamed Agent (\\d+)$",
+      "flags": "",
+      "replacement": "未命名智能体 $1",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0620",
+      "keys": [
+        "unnamed"
+      ],
+      "pattern": "^Unnamed skill (\\d+)$",
+      "flags": "",
+      "replacement": "未命名技能 $1",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0621",
+      "keys": [
+        "waiting"
+      ],
+      "pattern": "^Waiting for (\\d+) timers?$",
+      "flags": "",
+      "replacement": "正在等待 $1 个定时器",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0622",
+      "keys": [
+        "could"
+      ],
+      "pattern": "^Could(?:n['’]t| not) import cookies for (\\d+) sites?$",
+      "flags": "",
+      "replacement": "无法导入 $1 个站点的 Cookie",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0623",
+      "keys": [
+        "couldn"
+      ],
+      "pattern": "^Couldn['’]t load saved credentials:\\s*([^\\r\\n]{1,200})$",
+      "flags": "",
+      "replacement": "无法加载已保存的凭据：$1",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0624",
+      "keys": [
+        "couldn"
+      ],
+      "pattern": "^Couldn['’]t load apps:\\s*([^\\r\\n]{1,200})$",
+      "flags": "",
+      "replacement": "无法加载应用：$1",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0625",
+      "keys": [
+        "couldn"
+      ],
+      "pattern": "^Couldn['’]t start the coordinator:\\s*([^\\r\\n]{1,200})$",
+      "flags": "",
+      "replacement": "无法启动协调器：$1",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0626",
+      "keys": [
+        "couldn"
+      ],
+      "pattern": "^Couldn['’]t open ([^\\r\\n]{1,100})$",
+      "flags": "",
+      "replacement": "无法打开 $1",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0627",
+      "keys": [
+        "could"
+      ],
+      "pattern": "^Could not load ([^\\r\\n:]{1,120}):\\s*([^\\r\\n]{1,200})$",
+      "flags": "",
+      "replacement": "无法加载“$1”：$2",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0628",
+      "keys": [
+        "could"
+      ],
+      "pattern": "^Could not apply the selected permissions:\\s*([^\\r\\n]{1,200})$",
+      "flags": "",
+      "replacement": "无法应用所选权限：$1",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0629",
+      "keys": [
+        "invited"
+      ],
+      "pattern": "^Invited by (@?[^\\r\\n]{1,100})$",
+      "flags": "",
+      "replacement": "邀请人：$1",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0630",
+      "keys": [
+        "you"
+      ],
+      "pattern": "^You['’]re in control — the agent has stopped\\. Finish in ([^\\r\\n,]{1,80}), then message the agent if you want it to continue\\.$",
+      "flags": "",
+      "replacement": "由您接管中——智能体已停止。请在 $1 中完成操作，如需智能体继续执行请再发消息。",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0631",
+      "keys": [
+        "you"
+      ],
+      "pattern": "^You can attach up to (\\d+) files? per message\\.$",
+      "flags": "",
+      "replacement": "每条消息最多可附加 $1 个文件。",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0632",
+      "keys": [
+        "you"
+      ],
+      "pattern": "^You are now on ([^\\r\\n]{1,80})$",
+      "flags": "",
+      "replacement": "您当前已切换至 $1",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0633",
+      "keys": [
+        "already"
+      ],
+      "pattern": "^Already turned on ([^?\\r\\n]{1,100})\\?$",
+      "flags": "",
+      "replacement": "已开启 $1？",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0634",
+      "keys": [
+        "review"
+      ],
+      "pattern": "^Review (\\d+) comments?$",
+      "flags": "",
+      "replacement": "审查 $1 条评论",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0635",
+      "keys": [
+        "command"
+      ],
+      "pattern": "^Command:\\s*([^\\r\\n]{1,200})$",
+      "flags": "",
+      "replacement": "命令：$1",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0636",
+      "keys": [
+        "combined"
+      ],
+      "pattern": "^Combined attachments can['’]t exceed ([^\\r\\n]{1,30}) per message\\.$",
+      "flags": "",
+      "replacement": "每条消息的附件总大小不得超过 $1。",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0637",
+      "keys": [
+        "direct"
+      ],
+      "pattern": "^Direct upload limits: up to (\\d{1,3}(?:,\\d{3})+|\\d+) files? and ([^\\r\\n]{1,30}) per message, or (\\d{1,3}(?:,\\d{3})+|\\d+) files? per folder\\.$",
+      "flags": "",
+      "replacement": "直接上传限额：每条消息最多 $1 个文件且总计 $2，或每个文件夹最多 $3 个文件。",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0638",
+      "keys": [
+        "file"
+      ],
+      "pattern": "^File name \"([^\"\\r\\n]{1,160})\" is not allowed$",
+      "flags": "",
+      "replacement": "不允许使用文件名“$1”",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0639",
+      "keys": [
+        "file"
+      ],
+      "pattern": "^File name \"([^\"\\r\\n]{1,160})\" cannot contain path separators$",
+      "flags": "",
+      "replacement": "文件名“$1”不能包含路径分隔符",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0640",
+      "keys": [
+        "file"
+      ],
+      "pattern": "^File name must be at most (\\d+) characters$",
+      "flags": "",
+      "replacement": "文件名最多可包含 $1 个字符",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0641",
+      "keys": [
+        "folder"
+      ],
+      "pattern": "^Folder has more than (\\d+) files$",
+      "flags": "",
+      "replacement": "文件夹中的文件超过 $1 个",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0642",
+      "keys": [
+        "folder"
+      ],
+      "pattern": "^Folder is larger than (\\d+(?:\\.\\d+)?)MB$",
+      "flags": "",
+      "replacement": "文件夹大小超过 $1 MB",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0643",
+      "keys": [
+        "folder"
+      ],
+      "pattern": "^Folder is nested deeper than (\\d+)$",
+      "flags": "",
+      "replacement": "文件夹嵌套深度超过 $1 层",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0644",
+      "keys": [
+        "unable"
+      ],
+      "pattern": "^Unable to read \"([^\"\\r\\n]{1,160})\"$",
+      "flags": "",
+      "replacement": "无法读取“$1”",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0645",
+      "keys": [
+        "unable"
+      ],
+      "pattern": "^Unable to search @([^\\s\\r\\n]{1,60})$",
+      "flags": "",
+      "replacement": "无法搜索 @$1",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0646",
+      "keys": [
+        "unable"
+      ],
+      "pattern": "^Unable to load PDF:\\s*([^\\r\\n]{1,200})$",
+      "flags": "",
+      "replacement": "无法加载 PDF：$1",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0647",
+      "keys": [
+        "message"
+      ],
+      "pattern": "^Message pending\\. (\\d+) messages pending\\.$",
+      "flags": "",
+      "replacement": "消息待发送。共有 $1 条待发送消息。",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0648",
+      "keys": [
+        "no"
+      ],
+      "pattern": "^No MCP servers found for \"([^\\r\\n]{1,120})\"$",
+      "flags": "",
+      "replacement": "未找到与“$1”匹配的 MCP 服务器",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0649",
+      "keys": [
+        "no"
+      ],
+      "pattern": "^No hosts in ([^\\r\\n]{1,120}) yet\\. Type one above\\.$",
+      "flags": "",
+      "replacement": "$1 中尚无主机，请在上方输入。",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0650",
+      "keys": [
+        "preparing"
+      ],
+      "pattern": "^Preparing tool calls \\((\\d+)\\)$",
+      "flags": "",
+      "replacement": "正在准备工具调用（$1）",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0651",
+      "keys": [
+        "imported"
+      ],
+      "pattern": "^Imported (\\d+) items? into Antigravity\\.$",
+      "flags": "",
+      "replacement": "已将 $1 项导入到 Antigravity。",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0652",
+      "keys": [
+        "hid"
+      ],
+      "pattern": "^Hid ([^\\r\\n]{1,100}) from sidebar$",
+      "flags": "",
+      "replacement": "已从侧边栏隐藏“$1”",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0653",
+      "keys": [
+        "__digit__"
+      ],
+      "pattern": "^(\\d+) available$",
+      "flags": "",
+      "replacement": "$1 次可用",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0654",
+      "keys": [
+        "__digit__"
+      ],
+      "pattern": "^(\\d+) tools? in this MCP server \\(([\\d,]+) tokens\\) exceeded the customization budget and were excluded from context\\.?$",
+      "flags": "",
+      "replacement": "此 MCP 服务器中有 $1 个工具（$2 Token）超出自定义预算，已从上下文中排除。",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0655",
+      "keys": [
+        "__digit__"
+      ],
+      "pattern": "^(\\d+) rule items? from selected apps$",
+      "flags": "",
+      "replacement": "来自所选应用的 $1 条规则",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0656",
+      "keys": [
+        "__digit__"
+      ],
+      "pattern": "^(\\d+) skills?, MCP servers?, (?:and|or) tools? from selected apps$",
+      "flags": "",
+      "replacement": "来自所选应用的 $1 项技能、MCP 服务器与工具",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0657",
+      "keys": [
+        "__digit__"
+      ],
+      "pattern": "^(\\d+) recent local sessions? from the last 30 days$",
+      "flags": "",
+      "replacement": "最近 30 天内的 $1 个近期本地会话",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0658",
+      "keys": [
+        "__digit__"
+      ],
+      "pattern": "^(\\d+) chats? (?:was|were) already imported and (?:was|were) skipped\\.$",
+      "flags": "",
+      "replacement": "已跳过 $1 条先前已导入的对话。",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0659",
+      "keys": [
+        "__digit__"
+      ],
+      "pattern": "^(\\d+) new team agents?$",
+      "flags": "",
+      "replacement": "$1 个新的团队智能体",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0660",
+      "keys": [
+        "__digit__"
+      ],
+      "pattern": "^(\\d+) agent invitations?$",
+      "flags": "",
+      "replacement": "$1 条智能体邀请",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0661",
+      "keys": [
+        "__digit__"
+      ],
+      "pattern": "^(\\d+) calls? · ([^\\r\\n]{1,30})$",
+      "flags": "",
+      "replacement": "$1 次通话 · $2",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0662",
+      "keys": [
+        "__digit__"
+      ],
+      "pattern": "^(\\d+) items? could not be stopped:\\s*([^\\r\\n]{1,200})$",
+      "flags": "",
+      "replacement": "有 $1 项无法停止：$2",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0663",
+      "keys": [
+        "__digit__"
+      ],
+      "pattern": "^(\\d+) / (\\d+) rows$",
+      "flags": "",
+      "replacement": "$1 / $2 行",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0664",
+      "keys": [
+        "__other__"
+      ],
+      "pattern": "^\"([^\"\\r\\n]{1,160})\" exceeds the (\\d+(?:\\.\\d+)?) MB file size limit$",
+      "flags": "",
+      "replacement": "“$1”超出 $2 MB 文件大小上限",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0665",
+      "keys": [
+        "__other__"
+      ],
+      "pattern": "^\"([^\"\\r\\n]{1,160})\" is corrupted or not a valid file$",
+      "flags": "",
+      "replacement": "“$1”已损坏或不是有效文件",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0666",
+      "keys": [
+        "__other__"
+      ],
+      "pattern": "^\"([^\"\\r\\n]{1,160})\" must be a valid UTF-8 text file$",
+      "flags": "",
+      "replacement": "“$1”必须是有效的 UTF-8 文本文件",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0667",
+      "keys": [
+        "__other__"
+      ],
+      "pattern": "^@([^\\s\\r\\n]{1,60}) is currently unavailable$",
+      "flags": "",
+      "replacement": "@$1 当前不可用",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0668",
+      "keys": [
+        "__other__"
+      ],
+      "pattern": "^… \\((\\d+) lines? above hidden\\)$",
+      "flags": "",
+      "replacement": "…（上方已隐藏 $1 行）",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0669",
+      "keys": [
+        "__other__"
+      ],
+      "pattern": "^\\+(\\d+) more \\(Show all\\)$",
+      "flags": "",
+      "replacement": "+$1 项更多（显示全部）",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0670",
+      "keys": [
+        "__other__"
+      ],
+      "pattern": "^\\+(\\d+) more lines?$",
+      "flags": "",
+      "replacement": "还有 $1 行",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0671",
+      "keys": [
+        "__other__"
+      ],
+      "pattern": "^\\.\\.\\. (\\d+) lines$",
+      "flags": "",
+      "replacement": "... $1 行",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0672",
+      "keys": [
+        "error"
+      ],
+      "pattern": "^Error ID:\\s*([^\\r\\n]{1,80})$",
+      "flags": "",
+      "replacement": "错误 ID：$1",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0673",
+      "keys": [
+        "preview"
+      ],
+      "pattern": "^Preview unavailable — ([^\\r\\n]{1,200})$",
+      "flags": "",
+      "replacement": "无法预览——$1",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0674",
+      "keys": [
+        "automation"
+      ],
+      "pattern": "^Automation backlog \\(([^)\\r\\n]{1,120})\\)$",
+      "flags": "",
+      "replacement": "自动化积压（$1）",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0675",
+      "keys": [
+        "workflow"
+      ],
+      "pattern": "^Workflow permission \\(([^)\\r\\n]{1,120})\\):$",
+      "flags": "",
+      "replacement": "工作流权限（$1）：",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0676",
+      "keys": [
+        "conflict"
+      ],
+      "pattern": "^Conflict: also assigned to ([^\\r\\n]{1,120})$",
+      "flags": "",
+      "replacement": "冲突：也已分配给“$1”",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0677",
+      "keys": [
+        "intended"
+      ],
+      "pattern": "^Intended primarily for previewing local development servers \\(e\\.g\\., ([^)\\r\\n]{1,120})\\)\\.$",
+      "flags": "",
+      "replacement": "主要用于预览本地开发服务器（例如 $1）。",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0678",
+      "keys": [
+        "settings"
+      ],
+      "pattern": "^Settings - ([^\\r\\n]{1,60})$",
+      "flags": "",
+      "replacement": "设置 - $1",
+      "translateGroups": [
+        1
+      ]
+    },
+    {
+      "id": "r_0679",
+      "keys": [
+        "chrome"
+      ],
+      "pattern": "^Chrome blocked cookie access while running\\. Open ([^\\s\\r\\n]{1,120}) in Chrome, turn on remote debugging, then try again\\.$",
+      "flags": "",
+      "replacement": "Chrome 在运行期间阻止了 Cookie 访问。请在 Chrome 中打开 $1，开启远程调试后重试。",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0680",
+      "keys": [
+        "clearing"
+      ],
+      "pattern": "^Clearing cookies and site data for ([^\\s\\r\\n]{1,120}) may sign you out of this site\\.$",
+      "flags": "",
+      "replacement": "清除 $1 的 Cookie 和网站数据可能会使您退出此网站登录。",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0681",
+      "keys": [
+        "check"
+      ],
+      "pattern": "^Check if there is a typo in ([^\\s\\r\\n,]{1,120}), or open the page in your external browser\\.$",
+      "flags": "",
+      "replacement": "请检查 $1 是否有拼写错误，或在外部浏览器中打开此页面。",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0682",
+      "keys": [
+        "many"
+      ],
+      "pattern": "^Many external websites \\(such as Google Search, GitHub, or Wikipedia\\) restrict iframe embedding via ([^\\r\\n]{1,60}) or ([^\\r\\n.]{1,60})\\. If a page fails to load, use the ([^\\r\\n]{1,60}) icon in the URL bar\\.$",
+      "flags": "",
+      "replacement": "许多外部网站（例如 Google 搜索、GitHub 或维基百科）会通过 $1 或 $2 限制 iframe 嵌入。如果页面加载失败，请点击 URL 栏中的 $3 图标。",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0683",
+      "keys": [
+        "can"
+      ],
+      "pattern": "^Can['’]t access \"([^\"\\r\\n]{1,200})\"\\. macOS privacy settings are blocking Antigravity from this location\\. Allow Antigravity in System Settings > Privacy & Security > Files and Folders \\(or Full Disk Access\\)\\.$",
+      "flags": "",
+      "replacement": "无法访问“$1”。macOS 隐私设置正在阻止 Antigravity 访问此位置。请在“系统设置 > 隐私与安全性 > 文件和文件夹”（或“完全磁盘访问权限”）中允许 Antigravity。",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0684",
+      "keys": [
+        "github"
+      ],
+      "pattern": "^GitHub token validation failed \\(status ([^)\\r\\n]{1,20})\\)\\.$",
+      "flags": "",
+      "replacement": "GitHub 令牌验证失败（状态码：$1）。",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0685",
+      "keys": [
+        "image"
+      ],
+      "pattern": "^Image fetch failed \\(status ([^)\\r\\n]{1,20})\\)$",
+      "flags": "",
+      "replacement": "获取图片失败（状态码：$1）",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0686",
+      "keys": [
+        "unsupported"
+      ],
+      "pattern": "^Unsupported image content type:\\s*([^\\r\\n]{1,80})$",
+      "flags": "",
+      "replacement": "不支持的图片内容类型：$1",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0687",
+      "keys": [
+        "proceed"
+      ],
+      "pattern": "^Proceed to ([^\\s\\r\\n]{1,120}) \\(unsafe\\)$",
+      "flags": "",
+      "replacement": "继续前往 $1（不安全）",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0688",
+      "keys": [
+        "an"
+      ],
+      "pattern": "^An embedded page at ([^\\s\\r\\n]{1,120}) says$",
+      "flags": "",
+      "replacement": "$1 上的嵌入页面提示",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0689",
+      "keys": [
+        "zoom"
+      ],
+      "pattern": "^Zoom (\\d+)%, reset to fit$",
+      "flags": "",
+      "replacement": "缩放 $1%，重置为自适应大小",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0690",
+      "keys": [
+        "start"
+      ],
+      "pattern": "^Start Best-of-(\\d+)$",
+      "flags": "",
+      "replacement": "启动 Best-of-$1",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0691",
+      "keys": [
+        "checkpoint"
+      ],
+      "pattern": "^Checkpoint #(\\d+) \\(Intent Only\\)$",
+      "flags": "",
+      "replacement": "检查点 #$1（仅意图）",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0692",
+      "keys": [
+        "automatically"
+      ],
+      "pattern": "^Automatically create a new ([^\\r\\n]{1,40}) workspace when the conversation starts, Worktree from ([^\\r\\n]{1,120})$",
+      "flags": "",
+      "replacement": "在对话开始时自动创建新的 $1 工作区，并基于 $2 创建工作树",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0693",
+      "keys": [
+        "enter"
+      ],
+      "pattern": "^Enter a valid public https:// URL for ([^\\r\\n]{1,80}) with only a hostname \\(no path, port, query, or IP address\\)\\.$",
+      "flags": "",
+      "replacement": "请为 $1 输入仅包含主机名的有效公开 https:// URL（不含路径、端口、查询参数或 IP 地址）。",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0694",
+      "keys": [
+        "enter"
+      ],
+      "pattern": "^Enter a URL \\(e\\.g\\. ([^)\\r\\n]{1,120})\\)$",
+      "flags": "",
+      "replacement": "输入 URL（例如 $1）",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0695",
+      "keys": [
+        "a"
+      ],
+      "pattern": "^A project's private resources must all belong to one owner \\(([^)\\r\\n]{1,100})\\)\\.$",
+      "flags": "",
+      "replacement": "项目的私有资源必须全部属于同一所有者（$1）。",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0696",
+      "keys": [
+        "web"
+      ],
+      "pattern": "^Web search prioritized results from (\\S{1,253})\\. The LLM decided that this would yield the best results\\. If this is not desired, you can simply tell the agent to search without a domain filter\\.$",
+      "flags": "",
+      "replacement": "本次网页搜索优先显示了来自 $1 的结果。语言模型认为这样能获得最佳结果。如不需要，可直接让智能体搜索时不按域名筛选。",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0697",
+      "keys": [
+        "browser"
+      ],
+      "pattern": "^Browser tools \\(([^)\\r\\n]{1,120})\\)$",
+      "flags": "",
+      "replacement": "浏览器工具（$1）",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0698",
+      "keys": [
+        "system"
+      ],
+      "pattern": "^System default \\(([^)\\r\\n]{1,100})\\)$",
+      "flags": "",
+      "replacement": "系统默认（$1）",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0699",
+      "keys": [
+        "step"
+      ],
+      "pattern": "^Step at index (\\d+) not found$",
+      "flags": "",
+      "replacement": "未找到索引为 $1 的步骤",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0700",
+      "keys": [
+        "task"
+      ],
+      "pattern": "^Task \"([^\"\\r\\n]{1,100})\" not found\\.$",
+      "flags": "",
+      "replacement": "未找到任务“$1”。",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0701",
+      "keys": [
+        "task"
+      ],
+      "pattern": "^Task completed in ([^\\r\\n]{1,100})$",
+      "flags": "",
+      "replacement": "已在 $1 中完成任务",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0702",
+      "keys": [
+        "exited"
+      ],
+      "pattern": "^Exited with code (-?\\d+)\\.$",
+      "flags": "",
+      "replacement": "已退出，退出码：$1。",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0703",
+      "keys": [
+        "use"
+      ],
+      "pattern": "^Use ([^\\s\\r\\n]{1,40}) on its own to open the feedback form$",
+      "flags": "",
+      "replacement": "请单独使用 $1 打开反馈表单",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0704",
+      "keys": [
+        "take"
+      ],
+      "pattern": "^Take control of ([^\\r\\n]{1,100})$",
+      "flags": "",
+      "replacement": "接管 $1",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0705",
+      "keys": [
+        "open"
+      ],
+      "pattern": "^Open ([^\\r\\n]{1,60}) link\\?$",
+      "flags": "",
+      "replacement": "要打开 $1 链接吗？",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0706",
+      "keys": [
+        "select"
+      ],
+      "pattern": "^Select model with ([^\\r\\n]{1,30})$",
+      "flags": "",
+      "replacement": "按 $1 选择模型",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0707",
+      "keys": [
+        "remove"
+      ],
+      "pattern": "^Remove from history \\(([^)\\r\\n]{1,30})\\)$",
+      "flags": "",
+      "replacement": "从历史记录中移除（$1）",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0708",
+      "keys": [
+        "skip"
+      ],
+      "pattern": "^Skip \\(([^)\\r\\n]{1,30})\\), Skip All \\(([^)\\r\\n]{1,30})\\)$",
+      "flags": "",
+      "replacement": "跳过（$1），全部跳过（$2）",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0709",
+      "keys": [
+        "not"
+      ],
+      "pattern": "^Not referenced by any feature \\((\\d+)\\)$",
+      "flags": "",
+      "replacement": "未被任何功能引用（$1）",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0710",
+      "keys": [
+        "show"
+      ],
+      "pattern": "^Show submitted \\((\\d+)\\)$",
+      "flags": "",
+      "replacement": "显示已提交（$1）",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0711",
+      "keys": [
+        "generation"
+      ],
+      "pattern": "^Generation Steps \\((\\d+)\\)$",
+      "flags": "",
+      "replacement": "生成步骤（$1）",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0712",
+      "keys": [
+        "searching"
+      ],
+      "pattern": "^Searching as ([^\\r\\n]{1,100})$",
+      "flags": "",
+      "replacement": "正以 $1 身份搜索",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0713",
+      "keys": [
+        "triggered"
+      ],
+      "pattern": "^Triggered ([^\\r\\n]{1,60})$",
+      "flags": "",
+      "replacement": "触发时间：$1",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0714",
+      "keys": [
+        "zipping"
+      ],
+      "pattern": "^Zipping ([^\\r\\n…]{1,120})…$",
+      "flags": "",
+      "replacement": "正在压缩 $1…",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0715",
+      "keys": [
+        "download"
+      ],
+      "pattern": "^Download ([^\\r\\n/\\\\]{1,140}\\.[a-zA-Z0-9]{1,8})$",
+      "flags": "",
+      "replacement": "下载 $1",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0716",
+      "keys": [
+        "__other__"
+      ],
+      "pattern": "^([^\\r\\n]{1,120}) \\(disabled by admin\\)$",
+      "flags": "",
+      "replacement": "$1（已被管理员停用）",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0717",
+      "keys": [
+        "__other__"
+      ],
+      "pattern": "^([^\\r\\n·]{1,60}) · (\\d+) items? ready to import$",
+      "flags": "",
+      "replacement": "$1 · $2 项待导入",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0718",
+      "keys": [
+        "__other__"
+      ],
+      "pattern": "^([^\\r\\n]{1,80}) · paused$",
+      "flags": "",
+      "replacement": "$1 · 已暂停",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0719",
+      "keys": [
+        "__other__"
+      ],
+      "pattern": "^([^\\r\\n]{1,80}) · This computer · Same conversation$",
+      "flags": "",
+      "replacement": "$1 · 本机 · 同一对话",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0720",
+      "keys": [
+        "__other__"
+      ],
+      "pattern": "^([^\\r\\n]{1,120}) — restore split view$",
+      "flags": "",
+      "replacement": "$1——恢复分屏视图",
+      "translateGroups": [
+        1
+      ]
+    },
+    {
+      "id": "r_0721",
+      "keys": [
+        "__other__"
+      ],
+      "pattern": "^([^\\r\\n]{1,100}) is no longer open$",
+      "flags": "",
+      "replacement": "$1 已不再打开",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0722",
+      "keys": [
+        "__other__"
+      ],
+      "pattern": "^([^\\r\\n]{1,100}) needs a few details from you before it can run\\.$",
+      "flags": "",
+      "replacement": "$1 需要您先提供一些详细信息才能运行。",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0723",
+      "keys": [
+        "__other__"
+      ],
+      "pattern": "^([^\\r\\n]{1,100}) needs you to sign in before it can be used\\.$",
+      "flags": "",
+      "replacement": "“$1”需要您登录后才能使用。",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0724",
+      "keys": [
+        "__other__"
+      ],
+      "pattern": "^([^\\s\\r\\n]{1,120}) normally uses encryption to protect your information\\. When the browser tried to connect to [^\\s\\r\\n]{1,120} this time, the website sent back unusual and incorrect credentials\\. (.+)$",
+      "flags": "",
+      "replacement": "$1 通常会使用加密技术保护您的信息。浏览器此次尝试连接到 $1 时，网站返回了异常的错误凭据。$2",
+      "translateGroups": [
+        2
+      ]
+    },
+    {
+      "id": "r_0725",
+      "keys": null,
+      "pattern": "^(\\S{1,253}) ?['’]s server IP address could not be found\\.$",
+      "flags": "",
+      "replacement": "找不到 $1 的服务器 IP 地址。",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0726",
+      "keys": [
+        "__other__"
+      ],
+      "pattern": "^((?:~|/|[A-Za-z]:[\\\\/])[^\\r\\n]{1,160}) \\(default\\)$",
+      "flags": "",
+      "replacement": "$1（默认）",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0727",
+      "keys": [
+        "__digit__"
+      ],
+      "pattern": "^(\\d+) items?$",
+      "flags": "",
+      "replacement": "$1 项",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0728",
+      "keys": [
+        "__digit__"
+      ],
+      "pattern": "^(\\d+) auto-updated · (\\d+) needs? setup$",
+      "flags": "",
+      "replacement": "$1 个已自动更新 · $2 个需要设置",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0729",
+      "keys": [
+        "__digit__"
+      ],
+      "pattern": "^(\\d+) auto-updated plugins? needs? setup$",
+      "flags": "",
+      "replacement": "$1 个自动更新的插件需要设置",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0730",
+      "keys": [
+        "__digit__"
+      ],
+      "pattern": "^(\\d+) plugins? auto-updated$",
+      "flags": "",
+      "replacement": "$1 个插件已自动更新",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0731",
+      "keys": [
+        "__digit__"
+      ],
+      "pattern": "^(\\d+) auto-updated$",
+      "flags": "",
+      "replacement": "$1 个已自动更新",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0732",
+      "keys": [
+        "__digit__"
+      ],
+      "pattern": "^(\\d+) plugin updates? available$",
+      "flags": "",
+      "replacement": "有 $1 项插件更新可用",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0733",
+      "keys": [
+        "__digit__"
+      ],
+      "pattern": "^(\\d+) updates? available$",
+      "flags": "",
+      "replacement": "有 $1 项可用更新",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0734",
+      "keys": [
+        "__digit__"
+      ],
+      "pattern": "^(\\d+) updates? failed:\\s*(.+)$",
+      "flags": "",
+      "replacement": "$1 项更新失败：$2",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0735",
+      "keys": [
+        "__digit__"
+      ],
+      "pattern": "^(\\d+) remote devices? connected to this computer\\.$",
+      "flags": "",
+      "replacement": "$1 台远程设备已连接到此计算机。",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0736",
+      "keys": [
+        "__digit__"
+      ],
+      "pattern": "^(\\d+) plugins? blocked by organization policy (?:is|are) skipped\\.$",
+      "flags": "",
+      "replacement": "系统将跳过 $1 个已被组织策略阻止的插件。",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0737",
+      "keys": [
+        "__digit__"
+      ],
+      "pattern": "^(\\d+) removed$",
+      "flags": "",
+      "replacement": "移除 $1",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0738",
+      "keys": [
+        "using"
+      ],
+      "pattern": "^Using computer · ([^\\r\\n·]{1,100}) · Thinking \\((\\d+)s\\)…$",
+      "flags": "",
+      "replacement": "正在使用电脑 · $1 · 思考中（$2 秒）…",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0739",
+      "keys": [
+        "using"
+      ],
+      "pattern": "^Using computer · ([^\\r\\n·]{1,100}) · Thinking…$",
+      "flags": "",
+      "replacement": "正在使用电脑 · $1 · 思考中…",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0740",
+      "keys": [
+        "using"
+      ],
+      "pattern": "^Using computer · Thinking \\((\\d+)s\\)…$",
+      "flags": "",
+      "replacement": "正在使用电脑 · 思考中（$1 秒）…",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0741",
+      "keys": [
+        "using"
+      ],
+      "pattern": "^Using computer · ([^\\r\\n·]{1,100}) · ([^\\r\\n]{1,120}) \\((\\d+)s\\)$",
+      "flags": "",
+      "replacement": "正在使用电脑 · $1 · $2（$3 秒）",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0742",
+      "keys": [
+        "using"
+      ],
+      "pattern": "^Using computer · ([^\\r\\n·]{1,100}) · ([^\\r\\n]{1,120})$",
+      "flags": "",
+      "replacement": "正在使用电脑 · $1 · $2",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0743",
+      "keys": [
+        "using"
+      ],
+      "pattern": "^Using computer · ([^\\r\\n]{1,120}) \\((\\d+)s\\)$",
+      "flags": "",
+      "replacement": "正在使用电脑 · $1（$2 秒）",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0744",
+      "keys": [
+        "using"
+      ],
+      "pattern": "^Using computer · ([^\\r\\n]{1,120})$",
+      "flags": "",
+      "replacement": "正在使用电脑 · $1",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0745",
+      "keys": [
+        "using"
+      ],
+      "pattern": "^Using computer \\((\\d+)s\\)$",
+      "flags": "",
+      "replacement": "正在使用电脑（$1 秒）",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0746",
+      "keys": [
+        "added"
+      ],
+      "pattern": "^Added ([^\\r\\n]{1,100}), but it failed to start$",
+      "flags": "",
+      "replacement": "已添加“$1”，但未能启动",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0747",
+      "keys": [
+        "added"
+      ],
+      "pattern": "^Added with update in ([^\\r\\n]{1,120})$",
+      "flags": "",
+      "replacement": "已在更新 $1 时添加",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0748",
+      "keys": [
+        "removed"
+      ],
+      "pattern": "^Removed with update in ([^\\r\\n]{1,120})$",
+      "flags": "",
+      "replacement": "已在更新 $1 时移除",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0749",
+      "keys": [
+        "adds"
+      ],
+      "pattern": "^Adds ([^\\r\\n·]{1,120}) · Removes ([^\\r\\n]{1,120})$",
+      "flags": "",
+      "replacement": "添加 $1 · 移除 $2",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0750",
+      "keys": [
+        "foreground"
+      ],
+      "pattern": "^Foreground action in ([^\\r\\n]{1,80})$",
+      "flags": "",
+      "replacement": "$1 中的前台操作",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0751",
+      "keys": [
+        "retry"
+      ],
+      "pattern": "^Retry updating ([^\\r\\n]{1,100})$",
+      "flags": "",
+      "replacement": "重试更新“$1”",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0752",
+      "keys": [
+        "review"
+      ],
+      "pattern": "^Review setup for ([^\\r\\n]{1,100})$",
+      "flags": "",
+      "replacement": "检查“$1”的设置",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0753",
+      "keys": [
+        "setup"
+      ],
+      "pattern": "^Setup required to finish updating (\\d+) plugins?$",
+      "flags": "",
+      "replacement": "需要设置才能完成 $1 个插件的更新",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0754",
+      "keys": [
+        "setup"
+      ],
+      "pattern": "^Setup required to finish updating ([^\\r\\n]{1,100})$",
+      "flags": "",
+      "replacement": "需要设置才能完成“$1”的更新",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0755",
+      "keys": [
+        "new"
+      ],
+      "pattern": "^New version (v?\\d[\\w.-]{0,30})$",
+      "flags": "",
+      "replacement": "新版本 $1",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0756",
+      "keys": [
+        "include"
+      ],
+      "pattern": "^Include ([^\\r\\n]{1,100}) in bundle$",
+      "flags": "",
+      "replacement": "在组合包中包含“$1”",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0757",
+      "keys": [
+        "expires"
+      ],
+      "pattern": "^Expires in (\\d[\\w:\\s-]{0,30})$",
+      "flags": "",
+      "replacement": "$1 后过期",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0758",
+      "keys": [
+        "zoom"
+      ],
+      "pattern": "^Zoom (\\d+%), reset to fit$",
+      "flags": "",
+      "replacement": "缩放 $1，重置为适合窗口",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0759",
+      "keys": [
+        "conversation"
+      ],
+      "pattern": "^Conversation:\\s*([^\\r\\n]{1,200})$",
+      "flags": "",
+      "replacement": "所属对话：$1",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0760",
+      "keys": [
+        "cost"
+      ],
+      "pattern": "^Cost summary:\\s*([^\\r\\n]{1,200})$",
+      "flags": "",
+      "replacement": "费用摘要：$1",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0761",
+      "keys": [
+        "always"
+      ],
+      "pattern": "^Always isn['’]t offered for ([^\\r\\n]{1,100}): it runs as a standalone executable without an app bundle\\.$",
+      "flags": "",
+      "replacement": "无法为 $1 提供“始终允许”：它以独立可执行文件运行，不含应用包。",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0762",
+      "keys": [
+        "always"
+      ],
+      "pattern": "^Always allow '([^\\r\\n]{1,160})'$",
+      "flags": "",
+      "replacement": "始终允许 '$1'",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0763",
+      "keys": [
+        "signed"
+      ],
+      "pattern": "^Signed by ([^\\r\\n]{1,160})$",
+      "flags": "",
+      "replacement": "签名者：$1",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0764",
+      "keys": [
+        "unpair"
+      ],
+      "pattern": "^Unpair ([^\\r\\n]{1,100}) \\(([^\\r\\n]{1,60})\\)$",
+      "flags": "",
+      "replacement": "取消配对 $1（$2）",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0765",
+      "keys": [
+        "unable"
+      ],
+      "pattern": "^Unable to load image:\\s*(.+)$",
+      "flags": "",
+      "replacement": "无法加载图片：$1",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0766",
+      "keys": [
+        "an"
+      ],
+      "pattern": "^An MCP server with this URL is already configured:\\s*([^\\r\\n]{1,120})\\.$",
+      "flags": "",
+      "replacement": "已配置使用此 URL 的 MCP 服务器：$1。",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0767",
+      "keys": [
+        "your"
+      ],
+      "pattern": "^Your network blocked voice dictation\\. Ask your admin to allow HTTP/2 to ([^\\s]+) and exempt it from TLS inspection\\.$",
+      "flags": "",
+      "replacement": "您的网络阻止了语音听写。请联系管理员放行到 $1 的 HTTP/2 连接并将其豁免于 TLS 检测。",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0768",
+      "keys": [
+        "your"
+      ],
+      "pattern": "^Your network blocked voice dictation\\. Ask your admin to allow HTTP/2 to ([^\\s]+)\\.$",
+      "flags": "",
+      "replacement": "您的网络阻止了语音听写。请联系管理员放行到 $1 的 HTTP/2 连接。",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0769",
+      "keys": [
+        "your"
+      ],
+      "pattern": "^Your network blocked voice dictation\\. Ask your admin to exempt ([^\\s]+) from TLS inspection\\.$",
+      "flags": "",
+      "replacement": "您的网络阻止了语音听写。请联系管理员将 $1 豁免于 TLS 检测。",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0770",
+      "keys": [
+        "your"
+      ],
+      "pattern": "^Your network['’]s proxy blocked voice dictation\\. Ask your admin to allow connections to ([^\\s]+)\\.$",
+      "flags": "",
+      "replacement": "您的网络代理阻止了语音听写。请联系管理员允许连接到 $1。",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0771",
+      "keys": [
+        "remove"
+      ],
+      "pattern": "^Remove header (\\d+)$",
+      "flags": "",
+      "replacement": "移除标头 $1",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0772",
+      "keys": [
+        "also"
+      ],
+      "pattern": "^Also saved in (\\d+) projects?$",
+      "flags": "",
+      "replacement": "也已保存在 $1 个项目",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0773",
+      "keys": [
+        "also"
+      ],
+      "pattern": "^Also saved in ([^\\r\\n]{1,120})$",
+      "flags": "",
+      "replacement": "也已保存在 $1",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0774",
+      "keys": [
+        "maximum"
+      ],
+      "pattern": "^Maximum (\\d+) attachments? reached$",
+      "flags": "",
+      "replacement": "已达到 $1 个附件的上限",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0775",
+      "keys": [
+        "bring"
+      ],
+      "pattern": "^Bring rules, skills, MCP servers, and recent local chats from other coding apps into ([^\\r\\n]{1,60})\\.$",
+      "flags": "",
+      "replacement": "将其他编程应用中的规则、技能、MCP 服务器和近期本地对话导入到 $1。",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0776",
+      "keys": [
+        "__other__"
+      ],
+      "pattern": "^\\+(\\d+) added · (\\d+) removed$",
+      "flags": "",
+      "replacement": "添加 +$1 · 移除 $2",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0777",
+      "keys": [
+        "__other__"
+      ],
+      "pattern": "^([^\\r\\n]{1,60}) can't be controlled by Computer Use\\. Browser Use is disabled by your organization's administrator\\.$",
+      "flags": "",
+      "replacement": "计算机使用无法控制 $1。您的组织管理员已停用浏览器使用。",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0778",
+      "keys": [
+        "__other__"
+      ],
+      "pattern": "^([^\\r\\n]{1,60}) can't be controlled by Computer Use\\. Browser Use isn't available to handle web pages right now\\.$",
+      "flags": "",
+      "replacement": "计算机使用无法控制 $1。浏览器使用目前无法处理网页。",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0779",
+      "keys": [
+        "__other__"
+      ],
+      "pattern": "^([^\\r\\n]{1,60}) can't be controlled by Computer Use\\. Set up Browser Use in Browser Settings to handle web pages\\.$",
+      "flags": "",
+      "replacement": "计算机使用无法控制 $1。请在“浏览器设置”中设置浏览器使用，以处理网页。",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0780",
+      "keys": [
+        "__other__"
+      ],
+      "pattern": "^([^\\r\\n]{1,80}) connected to this computer\\.$",
+      "flags": "",
+      "replacement": "$1 已连接到此计算机。",
+      "translateGroups": []
+    },
+    {
+      "id": "r_0781",
+      "keys": [
+        "__other__"
+      ],
+      "pattern": "^([^\\r\\n]{1,120}) \\(archived\\)$",
+      "flags": "",
+      "replacement": "$1（已归档）",
+      "translateGroups": []
+    }
+  ]
+}

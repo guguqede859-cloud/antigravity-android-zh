@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Antigravity 汉化助手</string>
+    <string name="xposed_description">Google Antigravity 安卓版无损深度中文汉化（LSPosed + 免 Root 无障碍双模式，基于 Windows 社区 MIT 词库适配）</string>
+    <string name="accessibility_service_label">Antigravity 汉化浮层服务</string>
+    <string name="accessibility_service_description">为 Google Antigravity 安卓客户端提供免 Root 实时中文界面浮层翻译。仅在 com.google.android.apps.antigravity 应用内生效，所有词库匹配均在本地离线完成，不采集密码、聊天内容或个人数据。</string>
+</resources>
