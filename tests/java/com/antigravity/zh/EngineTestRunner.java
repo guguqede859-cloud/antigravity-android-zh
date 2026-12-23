@@ -130,7 +130,7 @@ public final class EngineTestRunner {
         assertTrue(def.hookComposeLayout, "default hookComposeLayout");
         assertTrue(def.hookNotifications, "default hookNotifications");
         assertFalse(def.hookWebView, "default hookWebView=false");
-        assertFalse(def.overlayEnabled, "default overlayEnabled=false");
+        assertTrue(def.overlayEnabled, "default overlayEnabled=true");
         assertEquals(0, def.overlayStyle, "default overlayStyle");
         assertEquals(94, def.overlayOpacity, "default overlayOpacity");
     }

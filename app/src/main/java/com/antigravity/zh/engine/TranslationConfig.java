@@ -147,7 +147,7 @@ public final class TranslationConfig {
         private boolean hookComposeLayout = true;
         private boolean hookNotifications = true;
         private boolean hookWebView = false;
-        private boolean overlayEnabled = false;
+        private boolean overlayEnabled = true;
         private int overlayStyle = OVERLAY_STYLE_COVER;
         private int overlayOpacity = 94;
 

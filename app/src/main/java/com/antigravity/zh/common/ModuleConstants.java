@@ -9,8 +9,8 @@ public final class ModuleConstants {
     public static final String TARGET_PACKAGE = "com.google.android.apps.antigravity";
     public static final String PREFS_NAME = "antigravity_zh_prefs";
     public static final String PROVIDER_AUTHORITY = "com.antigravity.zh.provider";
-    public static final String VERSION_NAME = "1.0.0";
-    public static final int VERSION_CODE = 100;
+    public static final String VERSION_NAME = "1.0.1";
+    public static final int VERSION_CODE = 101;
 
     public static final String ASSET_WINDOWS_BASE = "dict/windows-base-zh-CN.json";
     public static final String ASSET_MOBILE_PACK = "dict/mobile-zh-CN.json";

@@ -2,6 +2,18 @@
   "version": "1.0.0",
   "rules": [
     {
+      "id": "m_new_in_target",
+      "keys": [
+        "new"
+      ],
+      "pattern": "^New in (.+)$",
+      "flags": "",
+      "replacement": "在 $1 中新建",
+      "translateGroups": [
+        1
+      ]
+    },
+    {
       "id": "r_0001",
       "keys": [
         "connected"

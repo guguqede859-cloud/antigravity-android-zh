@@ -15,6 +15,7 @@ import android.view.Gravity;
 import android.view.WindowManager;
 import android.view.accessibility.AccessibilityEvent;
 import android.view.accessibility.AccessibilityNodeInfo;
+import android.view.accessibility.AccessibilityWindowInfo;
 
 import com.antigravity.zh.common.CaptureStore;
 import com.antigravity.zh.common.ModuleConstants;
@@ -326,8 +327,8 @@ public final class AntigravityAccessibilityService extends AccessibilityService 
 
         AccessibilityNodeInfo root = null;
         try {
-            root = getRootInActiveWindow();
-            if (root == null || !isTargetNode(root)) {
+            root = findTargetRoot();
+            if (root == null) {
                 isTargetForeground = false;
                 clearOverlayNow();
                 return;
@@ -508,6 +509,48 @@ public final class AntigravityAccessibilityService extends AccessibilityService 
             }
         }
         return false;
+    }
+
+    private AccessibilityNodeInfo findTargetRoot() {
+        AccessibilityNodeInfo active = null;
+        try {
+            active = getRootInActiveWindow();
+            if (active != null && isTargetNode(active)) {
+                return active;
+            }
+            safeRecycle(active);
+            active = null;
+        } catch (Throwable ignored) {
+            safeRecycle(active);
+            active = null;
+        }
+
+        // Fallback for Android 14+ floating accessibility buttons / split-screen:
+        // inspect interactive application windows to locate Antigravity if visible.
+        try {
+            List<AccessibilityWindowInfo> windows = getWindows();
+            if (windows != null) {
+                for (int i = 0; i < windows.size(); i++) {
+                    AccessibilityWindowInfo win = windows.get(i);
+                    if (win == null || win.getType() != AccessibilityWindowInfo.TYPE_APPLICATION) {
+                        continue;
+                    }
+                    AccessibilityNodeInfo root = null;
+                    try {
+                        root = win.getRoot();
+                        if (root != null && isTargetNode(root)) {
+                            return root;
+                        }
+                    } catch (Throwable ignored) {
+                        // Skip inaccessible window.
+                    }
+                    safeRecycle(root);
+                }
+            }
+        } catch (Throwable ignored) {
+            // Ignore getWindows() failures.
+        }
+        return null;
     }
 
     private static boolean isTargetNode(AccessibilityNodeInfo node) {
